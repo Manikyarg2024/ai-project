@@ -37,3 +37,6 @@ htmlcov/
 .DS_Store
 # Build / package metadata
 *.egg-info/
+
+# Local database
+data/
