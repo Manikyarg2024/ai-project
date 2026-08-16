@@ -1,0 +1,13 @@
+
+=== PROMPT PLAYGROUND RESULT ===
+Task: extract
+Model: liquid/lfm-2.5-2.6b:free
+Latency: 31425.93 ms
+
+Output:
+{
+  "company_name": "Acme Technologies",
+  "review_date": "August 10, 2026",
+  "revenue_change": "12%",
+  "planned_action": "expand its analytics product team during the next quarter"
+}

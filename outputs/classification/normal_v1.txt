@@ -1,0 +1,11 @@
+
+=== PROMPT PLAYGROUND RESULT ===
+Task: classify
+Model: nvidia/nemotron-3-super-120b-a12b:free
+Latency: 4309.69 ms
+
+Output:
+{
+  "label": "billing",
+  "reason": "The user reports being charged twice for a subscription and requests a refund, which pertains to payments and charges."
+}

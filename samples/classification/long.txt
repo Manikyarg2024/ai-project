@@ -1,0 +1,5 @@
+The customer reported several problems with the company's software platform. When attempting to upload a large PDF document, the application sometimes stops responding. The customer also noticed that the dashboard takes a long time to load after logging in.
+
+The issue appears to occur mainly when processing larger documents. The customer tried restarting the application and clearing the browser cache, but the problem continued. They are asking the support team to investigate the application behavior and provide a solution.
+
+The customer did not report any payment, invoice, refund, subscription, or account-profile issues. Their main concern is that the application is not behaving correctly during document uploads and dashboard loading.
