@@ -1,0 +1,96 @@
+[
+  {
+    "case_id": "TC001",
+    "task": "classification",
+    "input": "I was charged twice for my monthly subscription.",
+    "expected": {
+      "label": "billing"
+    }
+  },
+  {
+    "case_id": "TC002",
+    "task": "classification",
+    "input": "The application crashes whenever I try to upload a document.",
+    "expected": {
+      "label": "technical"
+    }
+  },
+  {
+    "case_id": "TC003",
+    "task": "classification",
+    "input": "I cannot log in to my account after changing my password.",
+    "expected": {
+      "label": "account"
+    }
+  },
+  {
+    "case_id": "TC004",
+    "task": "classification",
+    "input": "Can you tell me more about your enterprise products?",
+    "expected": {
+      "label": "general"
+    }
+  },
+  {
+    "case_id": "TC005",
+    "task": "classification",
+    "input": "I need help with this issue. It is not working.",
+    "expected": {
+      "label": "technical"
+    }
+  },
+  {
+    "case_id": "TC006",
+    "task": "classification",
+    "input": "",
+    "expected": {
+      "label": "general"
+    }
+  },
+  {
+    "case_id": "TC007",
+    "task": "extraction",
+    "input": "Acme Technologies conducted its quarterly business review on August 10, 2026. Revenue increased by 12%. The company plans to expand its analytics product team.",
+    "expected": {
+      "company_name": "Acme Technologies",
+      "review_date": "August 10, 2026",
+      "revenue_change": "12%",
+      "planned_action": "expand its analytics product team"
+    }
+  },
+  {
+    "case_id": "TC008",
+    "task": "extraction",
+    "input": "The quarterly review was completed recently. The company reported strong performance but no specific revenue figure was provided.",
+    "expected": {
+      "company_name": null,
+      "review_date": null,
+      "revenue_change": null,
+      "planned_action": null
+    }
+  },
+  {
+    "case_id": "TC009",
+    "task": "summarization",
+    "input": "Acme Technologies reported a 12% increase in software subscription revenue during its quarterly review. Growth was driven by increased adoption of its enterprise analytics platform. The company plans to expand its analytics product team next quarter.",
+    "expected": {
+      "min_points": 3,
+      "max_points": 5,
+      "important_values": [
+        "12%",
+        "enterprise analytics platform",
+        "expand its analytics product team"
+      ]
+    }
+  },
+  {
+  "case_id": "TC010",
+  "task": "summarization",
+  "input": "",
+  "expected": {
+    "min_points": 0,
+    "max_points": 0,
+    "important_values": []
+  }
+ }
+]

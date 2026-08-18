@@ -1,0 +1,112 @@
+[
+  {
+    "case_id": "TC001",
+    "task": "classification",
+    "prompt_version": "v1",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "latency_ms": 11037.782357998367,
+    "validation_result": true,
+    "failure_category": null,
+    "failure_reason": null,
+    "accuracy_result": true
+  },
+  {
+    "case_id": "TC002",
+    "task": "classification",
+    "prompt_version": "v1",
+    "model": "cohere/north-mini-code:free",
+    "latency_ms": 7374.005875000876,
+    "validation_result": true,
+    "failure_category": null,
+    "failure_reason": null,
+    "accuracy_result": true
+  },
+  {
+    "case_id": "TC003",
+    "task": "classification",
+    "prompt_version": "v1",
+    "model": "nvidia/nemotron-3.5-content-safety:free",
+    "latency_ms": 4410.589769999206,
+    "validation_result": false,
+    "failure_category": "parse_error",
+    "failure_reason": "Expecting value: line 1 column 1 (char 0)",
+    "accuracy_result": null
+  },
+  {
+    "case_id": "TC004",
+    "task": "classification",
+    "prompt_version": "v1",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "latency_ms": 2665.0144340019324,
+    "validation_result": true,
+    "failure_category": null,
+    "failure_reason": null,
+    "accuracy_result": true
+  },
+  {
+    "case_id": "TC005",
+    "task": "classification",
+    "prompt_version": "v1",
+    "model": "poolside/laguna-s-2.1:free",
+    "latency_ms": 5221.020196000609,
+    "validation_result": true,
+    "failure_category": null,
+    "failure_reason": null,
+    "accuracy_result": true
+  },
+  {
+    "case_id": "TC006",
+    "task": "classification",
+    "prompt_version": "v1",
+    "model": "nvidia/nemotron-nano-9b-v2:free",
+    "latency_ms": 8908.572196000023,
+    "validation_result": true,
+    "failure_category": null,
+    "failure_reason": null,
+    "accuracy_result": true
+  },
+  {
+    "case_id": "TC007",
+    "task": "extraction",
+    "prompt_version": "v1",
+    "model": "openai/gpt-oss-20b:free",
+    "latency_ms": 4811.487784001656,
+    "validation_result": true,
+    "failure_category": null,
+    "failure_reason": null,
+    "accuracy_result": true
+  },
+  {
+    "case_id": "TC008",
+    "task": "extraction",
+    "prompt_version": "v1",
+    "model": "nvidia/nemotron-3.5-content-safety:free",
+    "latency_ms": 1468.6482359975344,
+    "validation_result": false,
+    "failure_category": "parse_error",
+    "failure_reason": "Expecting value: line 1 column 1 (char 0)",
+    "accuracy_result": null
+  },
+  {
+    "case_id": "TC009",
+    "task": "summarization",
+    "prompt_version": "v2",
+    "model": "nvidia/nemotron-3-nano-30b-a3b:free",
+    "latency_ms": 2406.924852002703,
+    "validation_result": true,
+    "failure_category": null,
+    "failure_reason": null,
+    "accuracy_result": true
+  },
+  {
+    "case_id": "TC010",
+    "task": "summarization",
+    "prompt_version": "v2",
+    "model": "cohere/north-mini-code:free",
+    "latency_ms": 13965.117181000096,
+    "validation_result": true,
+    "failure_category": null,
+    "failure_reason": null,
+    "accuracy_result": true
+  }
+]
