@@ -1,0 +1,6 @@
+Document ID: doc_007
+Title: Incident Reporting
+Category: Security
+Team: Security Operations
+
+Security incidents should be reported through the approved incident management process as soon as possible.

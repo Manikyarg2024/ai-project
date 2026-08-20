@@ -1,0 +1,6 @@
+Document ID: doc_010
+Title: Vendor Management
+Category: Operations
+Team: Operations
+
+Vendor information should be maintained using approved supplier management procedures.

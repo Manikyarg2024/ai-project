@@ -1,0 +1,6 @@
+Document ID: doc_003
+Title: IT Support
+Category: IT
+Team: IT Support
+
+Employees can contact the IT support team for approved hardware, software, and account-related assistance.

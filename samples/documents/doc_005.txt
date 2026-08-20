@@ -1,0 +1,6 @@
+Document ID: doc_005
+Title: Expense Submission
+Category: Finance
+Team: Finance Operations
+
+Business expenses should be submitted with the required receipts and supporting information.

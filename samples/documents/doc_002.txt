@@ -1,0 +1,6 @@
+Document ID: doc_002
+Title: Leave Policy
+Category: HR
+Team: People Operations
+
+Employees should submit planned leave requests through the approved leave management process.

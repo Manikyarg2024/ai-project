@@ -1,0 +1,6 @@
+Document ID: doc_001
+Title: Employee Onboarding
+Category: HR
+Team: People Operations
+
+Employee onboarding introduces new employees to the organization, required systems, policies, and team responsibilities.

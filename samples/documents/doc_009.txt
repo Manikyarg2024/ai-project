@@ -1,0 +1,6 @@
+Document ID: doc_009
+Title: Customer Support
+Category: Support
+Team: Customer Support
+
+Customer support requests should be categorized and assigned to the appropriate support queue.

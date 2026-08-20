@@ -1,0 +1,6 @@
+Document ID: doc_008
+Title: Project Planning
+Category: Project Management
+Team: PMO
+
+Project plans should define objectives, milestones, responsibilities, risks, and expected delivery dates.

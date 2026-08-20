@@ -1,0 +1,6 @@
+Document ID: doc_004
+Title: Password Reset
+Category: Security
+Team: IT Support
+
+Password reset requests must be completed through the approved account recovery process.
