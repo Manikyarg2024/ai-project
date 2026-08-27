@@ -34,7 +34,8 @@ def insert_document(
     source_path: str,
     updated_at: str,
 ) -> None:
-    """Insert a document into the documents table."""
+    """Insert a document or update it during re-ingestion."""
+
     with get_connection() as connection:
         connection.execute(
             """
@@ -46,6 +47,12 @@ def insert_document(
                 updated_at
             )
             VALUES (?, ?, ?, ?, ?)
+            ON CONFLICT(document_id)
+            DO UPDATE SET
+                title = excluded.title,
+                content = excluded.content,
+                source_path = excluded.source_path,
+                updated_at = excluded.updated_at
             """,
             (
                 document_id,

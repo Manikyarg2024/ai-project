@@ -1,7 +1,9 @@
 from dataclasses import dataclass
 from datetime import datetime, timezone
+import json
 from pathlib import Path
 
+from app.chunker import chunk_text
 from app.text_cleaner import clean_text
 
 
@@ -128,3 +130,61 @@ def load_documents(folder_path: str) -> list[PreprocessedDocument]:
         documents.append(document)
 
     return documents
+
+def create_chunks(
+    document: PreprocessedDocument,
+    chunk_size: int = 500,
+    overlap: int = 50,
+) -> list[dict]:
+    """Convert a preprocessed document into traceable chunks."""
+
+    chunks = chunk_text(
+        document.content,
+        chunk_size=chunk_size,
+        overlap=overlap,
+    )
+
+    records = []
+
+    for index, content in enumerate(chunks):
+        records.append(
+            {
+                "chunk_id": (
+                    f"{document.document_id}_chunk_{index:03d}"
+                ),
+                "document_id": document.document_id,
+                "title": document.title,
+                "source_path": document.source_path,
+                "updated_at": document.updated_at,
+                "chunk_index": index,
+                "category": document.category,
+                "team": document.team,
+                "content": content,
+            }
+        )
+
+    return records
+
+def write_chunks(
+    chunks: list[dict],
+    output_path: Path,
+) -> None:
+    """Write chunks to a JSONL file."""
+
+    output_path.parent.mkdir(
+        parents=True,
+        exist_ok=True,
+    )
+
+    with output_path.open(
+        "w",
+        encoding="utf-8",
+    ) as file:
+        for chunk in chunks:
+            file.write(
+                json.dumps(
+                    chunk,
+                    ensure_ascii=False,
+                )
+                + "\n"
+            )
