@@ -1,0 +1,52 @@
+[
+  {
+    "id": "q01",
+    "question": "How do new employees get started?",
+    "expected_document_id": "doc_001"
+  },
+  {
+    "id": "q02",
+    "question": "How should employees submit planned leave?",
+    "expected_document_id": "doc_002"
+  },
+  {
+    "id": "q03",
+    "question": "Who should employees contact for hardware and software assistance?",
+    "expected_document_id": "doc_003"
+  },
+  {
+    "id": "q04",
+    "question": "How can an employee reset their password?",
+    "expected_document_id": "doc_004"
+  },
+  {
+    "id": "q05",
+    "question": "What is required when submitting business expenses?",
+    "expected_document_id": "doc_005"
+  },
+  {
+    "id": "q06",
+    "question": "What should happen before code changes are merged?",
+    "expected_document_id": "doc_006"
+  },
+  {
+    "id": "q07",
+    "question": "How should security incidents be reported?",
+    "expected_document_id": "doc_007"
+  },
+  {
+    "id": "q08",
+    "question": "What should a project plan contain?",
+    "expected_document_id": "doc_008"
+  },
+  {
+    "id": "q09",
+    "question": "How should customer support requests be handled?",
+    "expected_document_id": "doc_009"
+  },
+  {
+    "id": "q10",
+    "question": "What information should be considered when planning software development?",
+    "expected_document_id": "doc_011"
+  }
+]

@@ -1,0 +1,452 @@
+[
+  {
+    "id": "q01",
+    "question": "How do new employees get started?",
+    "expected_document_id": "doc_001",
+    "expected_rank": 1,
+    "passed": true,
+    "results": [
+      {
+        "score": 0.6131595373153687,
+        "chunk_id": "doc_001_chunk_000",
+        "document_id": "doc_001",
+        "title": "Employee Onboarding",
+        "content": "Employee onboarding introduces new employees to the organization, required systems, policies, and team responsibilities.",
+        "source_path": "samples/documents/doc_001.txt",
+        "updated_at": "2026-08-20T09:56:14.992005+00:00",
+        "chunk_index": 0,
+        "category": "HR",
+        "team": "People Operations"
+      },
+      {
+        "score": 0.367844820022583,
+        "chunk_id": "doc_025_chunk_000",
+        "document_id": "doc_025",
+        "title": "Training Management",
+        "content": "# Training Management\n\n## Training Needs\n\nTeams should identify training needs based on role responsibilities, business priorities,\nand identified skill gaps.\n\n## Training Selection\n\nTraining activities should be selected based on relevance, quality, availability,\nand organizational requirements.\n\n## Enrollment\n\nEmployees should follow the approved enrollment process for assigned or optional training.\n\n## Completion\n\nRequired training should be completed within the specified timeframe.",
+        "source_path": "samples/documents/doc_025.md",
+        "updated_at": "2026-08-20T09:56:14.997392+00:00",
+        "chunk_index": 0,
+        "category": "HR",
+        "team": "Learning and Development"
+      },
+      {
+        "score": 0.3377622067928314,
+        "chunk_id": "doc_003_chunk_000",
+        "document_id": "doc_003",
+        "title": "IT Support",
+        "content": "Employees can contact the IT support team for approved hardware, software, and account-related assistance.",
+        "source_path": "samples/documents/doc_003.txt",
+        "updated_at": "2026-08-20T09:56:14.992480+00:00",
+        "chunk_index": 0,
+        "category": "IT",
+        "team": "IT Support"
+      }
+    ]
+  },
+  {
+    "id": "q02",
+    "question": "How should employees submit planned leave?",
+    "expected_document_id": "doc_002",
+    "expected_rank": 1,
+    "passed": true,
+    "results": [
+      {
+        "score": 0.8570571541786194,
+        "chunk_id": "doc_002_chunk_000",
+        "document_id": "doc_002",
+        "title": "Leave Policy",
+        "content": "Employees should submit planned leave requests through the approved leave management process.",
+        "source_path": "samples/documents/doc_002.txt",
+        "updated_at": "2026-08-20T09:56:14.992252+00:00",
+        "chunk_index": 0,
+        "category": "HR",
+        "team": "People Operations"
+      },
+      {
+        "score": 0.4526624083518982,
+        "chunk_id": "doc_020_chunk_001",
+        "document_id": "doc_020",
+        "title": "Business Continuity",
+        "content": "and actions for significant disruptions.\n\n## Communication\n\nDuring a disruption, communication should follow the approved organizational process.\nRelevant stakeholders should receive timely updates.\n\n## Testing\n\nContinuity procedures should be reviewed and tested periodically to identify gaps.\n\n## Improvement\n\nLessons from tests and real incidents should be used to improve continuity plans.",
+        "source_path": "samples/documents/doc_020.md",
+        "updated_at": "2026-08-20T09:56:14.996143+00:00",
+        "chunk_index": 1,
+        "category": "Operations",
+        "team": "Business Operations"
+      },
+      {
+        "score": 0.43569034337997437,
+        "chunk_id": "doc_025_chunk_000",
+        "document_id": "doc_025",
+        "title": "Training Management",
+        "content": "# Training Management\n\n## Training Needs\n\nTeams should identify training needs based on role responsibilities, business priorities,\nand identified skill gaps.\n\n## Training Selection\n\nTraining activities should be selected based on relevance, quality, availability,\nand organizational requirements.\n\n## Enrollment\n\nEmployees should follow the approved enrollment process for assigned or optional training.\n\n## Completion\n\nRequired training should be completed within the specified timeframe.",
+        "source_path": "samples/documents/doc_025.md",
+        "updated_at": "2026-08-20T09:56:14.997392+00:00",
+        "chunk_index": 0,
+        "category": "HR",
+        "team": "Learning and Development"
+      }
+    ]
+  },
+  {
+    "id": "q03",
+    "question": "Who should employees contact for hardware and software assistance?",
+    "expected_document_id": "doc_003",
+    "expected_rank": 1,
+    "passed": true,
+    "results": [
+      {
+        "score": 0.759010910987854,
+        "chunk_id": "doc_003_chunk_000",
+        "document_id": "doc_003",
+        "title": "IT Support",
+        "content": "Employees can contact the IT support team for approved hardware, software, and account-related assistance.",
+        "source_path": "samples/documents/doc_003.txt",
+        "updated_at": "2026-08-20T09:56:14.992480+00:00",
+        "chunk_index": 0,
+        "category": "IT",
+        "team": "IT Support"
+      },
+      {
+        "score": 0.41164833307266235,
+        "chunk_id": "doc_017_chunk_001",
+        "document_id": "doc_017",
+        "title": "Customer Support Process",
+        "content": "they can be routed to the correct support team.\n\n## Prioritization\n\nSupport teams should consider impact, urgency, and customer requirements when assigning\npriority.\n\n## Investigation\n\nSupport representatives should review available information and perform appropriate\ntroubleshooting before escalating an issue.\n\n## Escalation\n\nComplex or unresolved issues should be transferred to the appropriate specialist team\nwith relevant investigation details.",
+        "source_path": "samples/documents/doc_017.md",
+        "updated_at": "2026-08-20T09:56:14.995499+00:00",
+        "chunk_index": 1,
+        "category": "Support",
+        "team": "Customer Support"
+      },
+      {
+        "score": 0.40126365423202515,
+        "chunk_id": "doc_009_chunk_000",
+        "document_id": "doc_009",
+        "title": "Customer Support",
+        "content": "Customer support requests should be categorized and assigned to the appropriate support queue.",
+        "source_path": "samples/documents/doc_009.txt",
+        "updated_at": "2026-08-20T09:56:14.993825+00:00",
+        "chunk_index": 0,
+        "category": "Support",
+        "team": "Customer Support"
+      }
+    ]
+  },
+  {
+    "id": "q04",
+    "question": "How can an employee reset their password?",
+    "expected_document_id": "doc_004",
+    "expected_rank": 1,
+    "passed": true,
+    "results": [
+      {
+        "score": 0.6448451280593872,
+        "chunk_id": "doc_004_chunk_000",
+        "document_id": "doc_004",
+        "title": "Password Reset",
+        "content": "Password reset requests must be completed through the approved account recovery process.",
+        "source_path": "samples/documents/doc_004.txt",
+        "updated_at": "2026-08-20T09:56:14.992703+00:00",
+        "chunk_index": 0,
+        "category": "Security",
+        "team": "IT Support"
+      },
+      {
+        "score": 0.3972000181674957,
+        "chunk_id": "doc_003_chunk_000",
+        "document_id": "doc_003",
+        "title": "IT Support",
+        "content": "Employees can contact the IT support team for approved hardware, software, and account-related assistance.",
+        "source_path": "samples/documents/doc_003.txt",
+        "updated_at": "2026-08-20T09:56:14.992480+00:00",
+        "chunk_index": 0,
+        "category": "IT",
+        "team": "IT Support"
+      },
+      {
+        "score": 0.327190101146698,
+        "chunk_id": "doc_013_chunk_000",
+        "document_id": "doc_013",
+        "title": "Security Awareness",
+        "content": "# Security Awareness Guidelines\n\nSecurity awareness helps employees recognize common security risks and follow approved\nprotection practices.\n\n## Account Security\n\nEmployees should protect account credentials and avoid sharing passwords with other users.\nMulti-factor authentication should be used where it is supported by the organization.",
+        "source_path": "samples/documents/doc_013.md",
+        "updated_at": "2026-08-20T09:56:14.994715+00:00",
+        "chunk_index": 0,
+        "category": "Security",
+        "team": "Security Operations"
+      }
+    ]
+  },
+  {
+    "id": "q05",
+    "question": "What is required when submitting business expenses?",
+    "expected_document_id": "doc_005",
+    "expected_rank": 1,
+    "passed": true,
+    "results": [
+      {
+        "score": 0.8403664827346802,
+        "chunk_id": "doc_005_chunk_000",
+        "document_id": "doc_005",
+        "title": "Expense Submission",
+        "content": "Business expenses should be submitted with the required receipts and supporting information.",
+        "source_path": "samples/documents/doc_005.txt",
+        "updated_at": "2026-08-20T09:56:14.992925+00:00",
+        "chunk_index": 0,
+        "category": "Finance",
+        "team": "Finance Operations"
+      },
+      {
+        "score": 0.6099305152893066,
+        "chunk_id": "doc_016_chunk_000",
+        "document_id": "doc_016",
+        "title": "Expense Management Process",
+        "content": "# Expense Management Process\n\nThe expense management process provides a consistent approach for recording and reviewing\nbusiness-related expenses.\n\n## Expense Creation\n\nEmployees should record expenses using the approved expense management process and\nprovide accurate transaction information.\n\n## Supporting Documents\n\nReceipts and other required supporting documents should be attached when submitting\nan expense claim.",
+        "source_path": "samples/documents/doc_016.md",
+        "updated_at": "2026-08-20T09:56:14.995319+00:00",
+        "chunk_index": 0,
+        "category": "Finance",
+        "team": "Finance Operations"
+      },
+      {
+        "score": 0.5353062748908997,
+        "chunk_id": "doc_016_chunk_001",
+        "document_id": "doc_016",
+        "title": "Expense Management Process",
+        "content": "be attached when submitting an expense claim.\n\n## Manager Review\n\nExpense claims should be reviewed by the appropriate manager before they are processed.\n\n## Finance Review\n\nFinance teams may review submitted claims for policy compliance, completeness, and\nappropriate categorization.\n\n## Reimbursement\n\nApproved expenses are processed according to the organization's normal reimbursement\nschedule.",
+        "source_path": "samples/documents/doc_016.md",
+        "updated_at": "2026-08-20T09:56:14.995319+00:00",
+        "chunk_index": 1,
+        "category": "Finance",
+        "team": "Finance Operations"
+      }
+    ]
+  },
+  {
+    "id": "q06",
+    "question": "What should happen before code changes are merged?",
+    "expected_document_id": "doc_006",
+    "expected_rank": 1,
+    "passed": true,
+    "results": [
+      {
+        "score": 0.7238730192184448,
+        "chunk_id": "doc_006_chunk_000",
+        "document_id": "doc_006",
+        "title": "Code Review",
+        "content": "Code changes should be reviewed by another developer before they are merged into the main development branch.",
+        "source_path": "samples/documents/doc_006.txt",
+        "updated_at": "2026-08-20T09:56:14.993147+00:00",
+        "chunk_index": 0,
+        "category": "Engineering",
+        "team": "Software Engineering"
+      },
+      {
+        "score": 0.6077370643615723,
+        "chunk_id": "doc_022_chunk_001",
+        "document_id": "doc_022",
+        "title": "Git Development Workflow",
+        "content": "executed before a branch is submitted for review.\n\n## Pull Request\n\nThe pull request should describe the purpose of the change and provide enough information\nfor reviewers to understand the implementation.\n\n## Review\n\nReviewers should examine correctness, maintainability, testing, and potential side effects.\n\n## Merge\n\nChanges should be merged only after the required checks and approvals have completed.",
+        "source_path": "samples/documents/doc_022.md",
+        "updated_at": "2026-08-20T09:56:14.996505+00:00",
+        "chunk_index": 1,
+        "category": "Engineering",
+        "team": "Software Engineering"
+      },
+      {
+        "score": 0.4368204176425934,
+        "chunk_id": "doc_011_chunk_001",
+        "document_id": "doc_011",
+        "title": "Software Development Guidelines",
+        "content": "acceptance criteria before implementation begins.\n\n## Implementation\n\nDevelopers should follow the coding standards used by the project.\nChanges should be focused, readable, and easy to maintain. New functionality should\ninclude appropriate automated tests whenever practical.\n\n## Code Review\n\nEvery significant change should be reviewed before it is merged.\nReviewers should consider correctness, maintainability, security, performance,\nand compatibility with existing functionality.",
+        "source_path": "samples/documents/doc_011.md",
+        "updated_at": "2026-08-20T09:56:14.994263+00:00",
+        "chunk_index": 1,
+        "category": "Engineering",
+        "team": "Software Engineering"
+      }
+    ]
+  },
+  {
+    "id": "q07",
+    "question": "How should security incidents be reported?",
+    "expected_document_id": "doc_007",
+    "expected_rank": 1,
+    "passed": true,
+    "results": [
+      {
+        "score": 0.7626556754112244,
+        "chunk_id": "doc_007_chunk_000",
+        "document_id": "doc_007",
+        "title": "Incident Reporting",
+        "content": "Security incidents should be reported through the approved incident management process as soon as possible.",
+        "source_path": "samples/documents/doc_007.txt",
+        "updated_at": "2026-08-20T09:56:14.993372+00:00",
+        "chunk_index": 0,
+        "category": "Security",
+        "team": "Security Operations"
+      },
+      {
+        "score": 0.7173542976379395,
+        "chunk_id": "doc_013_chunk_002",
+        "document_id": "doc_013",
+        "title": "Security Awareness",
+        "content": "in ways that bypass organizational protections.\n\n## Incident Reporting\n\nPotential security incidents should be reported through the approved security reporting\nprocess. Early reporting allows the security team to investigate and contain issues.\n\n## Training\n\nSecurity awareness training should be completed according to organizational requirements.\nEmployees should review updated guidance when security policies change.",
+        "source_path": "samples/documents/doc_013.md",
+        "updated_at": "2026-08-20T09:56:14.994715+00:00",
+        "chunk_index": 2,
+        "category": "Security",
+        "team": "Security Operations"
+      },
+      {
+        "score": 0.625401496887207,
+        "chunk_id": "doc_023_chunk_001",
+        "document_id": "doc_023",
+        "title": "Application Monitoring",
+        "content": "without exposing unapproved sensitive information.\n\n## Alerts\n\nAlerts should be configured for conditions that require investigation or action.\n\n## Incident Investigation\n\nMonitoring information should support troubleshooting and help teams identify the cause\nand impact of operational issues.",
+        "source_path": "samples/documents/doc_023.md",
+        "updated_at": "2026-08-20T09:56:14.996742+00:00",
+        "chunk_index": 1,
+        "category": "IT",
+        "team": "Platform Operations"
+      }
+    ]
+  },
+  {
+    "id": "q08",
+    "question": "What should a project plan contain?",
+    "expected_document_id": "doc_008",
+    "expected_rank": 1,
+    "passed": true,
+    "results": [
+      {
+        "score": 0.7539193034172058,
+        "chunk_id": "doc_008_chunk_000",
+        "document_id": "doc_008",
+        "title": "Project Planning",
+        "content": "Project plans should define objectives, milestones, responsibilities, risks, and expected delivery dates.",
+        "source_path": "samples/documents/doc_008.txt",
+        "updated_at": "2026-08-20T09:56:14.993592+00:00",
+        "chunk_index": 0,
+        "category": "Project Management",
+        "team": "PMO"
+      },
+      {
+        "score": 0.6354126930236816,
+        "chunk_id": "doc_014_chunk_000",
+        "document_id": "doc_014",
+        "title": "Project Management Process",
+        "content": "# Project Management Process\n\nProject management provides a structured way to plan, execute, monitor, and complete\norganizational projects.\n\n## Project Initiation\n\nProjects should begin with clearly defined objectives, stakeholders, expected outcomes,\nand high-level scope.\n\n## Planning\n\nThe project team should identify milestones, dependencies, resources, risks, and\nresponsibilities. Planning information should be reviewed with relevant stakeholders.",
+        "source_path": "samples/documents/doc_014.md",
+        "updated_at": "2026-08-20T09:56:14.994943+00:00",
+        "chunk_index": 0,
+        "category": "Project Management",
+        "team": "PMO"
+      },
+      {
+        "score": 0.5472500324249268,
+        "chunk_id": "doc_011_chunk_000",
+        "document_id": "doc_011",
+        "title": "Software Development Guidelines",
+        "content": "# Software Development Guidelines\n\nSoftware development activities should follow consistent engineering practices.\n\n## Planning\n\nDevelopment work should begin with a clear understanding of the business requirement.\nThe team should identify the expected behavior, technical constraints, dependencies,\nand acceptance criteria before implementation begins.",
+        "source_path": "samples/documents/doc_011.md",
+        "updated_at": "2026-08-20T09:56:14.994263+00:00",
+        "chunk_index": 0,
+        "category": "Engineering",
+        "team": "Software Engineering"
+      }
+    ]
+  },
+  {
+    "id": "q09",
+    "question": "How should customer support requests be handled?",
+    "expected_document_id": "doc_009",
+    "expected_rank": 1,
+    "passed": true,
+    "results": [
+      {
+        "score": 0.7212122082710266,
+        "chunk_id": "doc_009_chunk_000",
+        "document_id": "doc_009",
+        "title": "Customer Support",
+        "content": "Customer support requests should be categorized and assigned to the appropriate support queue.",
+        "source_path": "samples/documents/doc_009.txt",
+        "updated_at": "2026-08-20T09:56:14.993825+00:00",
+        "chunk_index": 0,
+        "category": "Support",
+        "team": "Customer Support"
+      },
+      {
+        "score": 0.687168300151825,
+        "chunk_id": "doc_017_chunk_000",
+        "document_id": "doc_017",
+        "title": "Customer Support Process",
+        "content": "# Customer Support Process\n\nThe customer support process ensures that customer requests are recorded, categorized,\ninvestigated, and resolved consistently.\n\n## Request Intake\n\nSupport requests should be recorded with sufficient information to understand the\ncustomer's question or reported problem.\n\n## Categorization\n\nRequests should be assigned to the appropriate category so that they can be routed\nto the correct support team.",
+        "source_path": "samples/documents/doc_017.md",
+        "updated_at": "2026-08-20T09:56:14.995499+00:00",
+        "chunk_index": 0,
+        "category": "Support",
+        "team": "Customer Support"
+      },
+      {
+        "score": 0.5543910264968872,
+        "chunk_id": "doc_012_chunk_002",
+        "document_id": "doc_012",
+        "title": "IT Service Management",
+        "content": "troubleshooting information and previous actions.\n\n## Resolution\n\nOnce the issue has been resolved, the support record should contain a clear description\nof the resolution. The requester should be informed when appropriate.\n\n## Continuous Improvement\n\nSupport teams should periodically review recurring issues and identify opportunities\nto improve documentation, monitoring, automation, or user guidance.",
+        "source_path": "samples/documents/doc_012.md",
+        "updated_at": "2026-08-20T09:56:14.994488+00:00",
+        "chunk_index": 2,
+        "category": "IT",
+        "team": "IT Operations"
+      }
+    ]
+  },
+  {
+    "id": "q10",
+    "question": "What information should be considered when planning software development?",
+    "expected_document_id": "doc_011",
+    "expected_rank": 1,
+    "passed": true,
+    "results": [
+      {
+        "score": 0.7216193079948425,
+        "chunk_id": "doc_011_chunk_000",
+        "document_id": "doc_011",
+        "title": "Software Development Guidelines",
+        "content": "# Software Development Guidelines\n\nSoftware development activities should follow consistent engineering practices.\n\n## Planning\n\nDevelopment work should begin with a clear understanding of the business requirement.\nThe team should identify the expected behavior, technical constraints, dependencies,\nand acceptance criteria before implementation begins.",
+        "source_path": "samples/documents/doc_011.md",
+        "updated_at": "2026-08-20T09:56:14.994263+00:00",
+        "chunk_index": 0,
+        "category": "Engineering",
+        "team": "Software Engineering"
+      },
+      {
+        "score": 0.591305136680603,
+        "chunk_id": "doc_008_chunk_000",
+        "document_id": "doc_008",
+        "title": "Project Planning",
+        "content": "Project plans should define objectives, milestones, responsibilities, risks, and expected delivery dates.",
+        "source_path": "samples/documents/doc_008.txt",
+        "updated_at": "2026-08-20T09:56:14.993592+00:00",
+        "chunk_index": 0,
+        "category": "Project Management",
+        "team": "PMO"
+      },
+      {
+        "score": 0.5183923244476318,
+        "chunk_id": "doc_014_chunk_001",
+        "document_id": "doc_014",
+        "title": "Project Management Process",
+        "content": "should be reviewed with relevant stakeholders.\n\n## Execution\n\nDuring execution, the project team tracks progress against the agreed plan. Changes\nshould be communicated to affected stakeholders.\n\n## Risk Management\n\nRisks should be identified early and monitored throughout the project lifecycle.\nEach significant risk should have an owner and an appropriate response plan.",
+        "source_path": "samples/documents/doc_014.md",
+        "updated_at": "2026-08-20T09:56:14.994943+00:00",
+        "chunk_index": 1,
+        "category": "Project Management",
+        "team": "PMO"
+      }
+    ]
+  }
+]
