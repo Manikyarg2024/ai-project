@@ -1,0 +1,462 @@
+{
+    "experiment": "day9_score_gap_analysis",
+    "definition": "score_gap = expected document score - strongest non-expected document score",
+    "experiments": [
+        {
+            "experiment_id": "baseline",
+            "average_score_gap": 0.178312,
+            "questions": [
+                {
+                    "question_id": "q01",
+                    "expected_source": "doc_001",
+                    "expected_score": 0.6131595373153687,
+                    "strongest_competitor_score": null,
+                    "score_gap": null
+                },
+                {
+                    "question_id": "q02",
+                    "expected_source": "doc_002",
+                    "expected_score": 0.8570570945739746,
+                    "strongest_competitor_score": 0.4526624083518982,
+                    "score_gap": 0.4043946862220764
+                },
+                {
+                    "question_id": "q03",
+                    "expected_source": "doc_003",
+                    "expected_score": 0.7590110301971436,
+                    "strongest_competitor_score": 0.41164830327033997,
+                    "score_gap": 0.3473627269268036
+                },
+                {
+                    "question_id": "q04",
+                    "expected_source": "doc_004",
+                    "expected_score": 0.6448451280593872,
+                    "strongest_competitor_score": null,
+                    "score_gap": null
+                },
+                {
+                    "question_id": "q05",
+                    "expected_source": "doc_005",
+                    "expected_score": 0.8403663635253906,
+                    "strongest_competitor_score": 0.6099304556846619,
+                    "score_gap": 0.23043590784072876
+                },
+                {
+                    "question_id": "q06",
+                    "expected_source": "doc_006",
+                    "expected_score": 0.7238729000091553,
+                    "strongest_competitor_score": 0.6077370643615723,
+                    "score_gap": 0.11613583564758301
+                },
+                {
+                    "question_id": "q07",
+                    "expected_source": "doc_007",
+                    "expected_score": 0.7626557350158691,
+                    "strongest_competitor_score": 0.7173542976379395,
+                    "score_gap": 0.04530143737792969
+                },
+                {
+                    "question_id": "q08",
+                    "expected_source": "doc_008",
+                    "expected_score": 0.7539193630218506,
+                    "strongest_competitor_score": 0.6354126930236816,
+                    "score_gap": 0.11850666999816895
+                },
+                {
+                    "question_id": "q09",
+                    "expected_source": "doc_009",
+                    "expected_score": 0.7212121486663818,
+                    "strongest_competitor_score": 0.687168300151825,
+                    "score_gap": 0.034043848514556885
+                },
+                {
+                    "question_id": "q10",
+                    "expected_source": "doc_011",
+                    "expected_score": 0.7216193079948425,
+                    "strongest_competitor_score": 0.591305136680603,
+                    "score_gap": 0.1303141713142395
+                }
+            ]
+        },
+        {
+            "experiment_id": "overlap100",
+            "average_score_gap": 0.183827,
+            "questions": [
+                {
+                    "question_id": "q01",
+                    "expected_source": "doc_001",
+                    "expected_score": 0.6131595373153687,
+                    "strongest_competitor_score": null,
+                    "score_gap": null
+                },
+                {
+                    "question_id": "q02",
+                    "expected_source": "doc_002",
+                    "expected_score": 0.8570570945739746,
+                    "strongest_competitor_score": 0.4356902837753296,
+                    "score_gap": 0.421366810798645
+                },
+                {
+                    "question_id": "q03",
+                    "expected_source": "doc_003",
+                    "expected_score": 0.7590110301971436,
+                    "strongest_competitor_score": 0.43903300166130066,
+                    "score_gap": 0.3199780285358429
+                },
+                {
+                    "question_id": "q04",
+                    "expected_source": "doc_004",
+                    "expected_score": 0.6448452472686768,
+                    "strongest_competitor_score": null,
+                    "score_gap": null
+                },
+                {
+                    "question_id": "q05",
+                    "expected_source": "doc_005",
+                    "expected_score": 0.8403663635253906,
+                    "strongest_competitor_score": 0.6099303960800171,
+                    "score_gap": 0.23043596744537354
+                },
+                {
+                    "question_id": "q06",
+                    "expected_source": "doc_006",
+                    "expected_score": 0.7238728404045105,
+                    "strongest_competitor_score": 0.5868821740150452,
+                    "score_gap": 0.13699066638946533
+                },
+                {
+                    "question_id": "q07",
+                    "expected_source": "doc_007",
+                    "expected_score": 0.7626557350158691,
+                    "strongest_competitor_score": 0.6727485656738281,
+                    "score_gap": 0.08990716934204102
+                },
+                {
+                    "question_id": "q08",
+                    "expected_source": "doc_008",
+                    "expected_score": 0.7539193630218506,
+                    "strongest_competitor_score": 0.6354126930236816,
+                    "score_gap": 0.11850666999816895
+                },
+                {
+                    "question_id": "q09",
+                    "expected_source": "doc_009",
+                    "expected_score": 0.7212120294570923,
+                    "strongest_competitor_score": 0.687168300151825,
+                    "score_gap": 0.034043729305267334
+                },
+                {
+                    "question_id": "q10",
+                    "expected_source": "doc_011",
+                    "expected_score": 0.7216193675994873,
+                    "strongest_competitor_score": 0.602230966091156,
+                    "score_gap": 0.1193884015083313
+                }
+            ]
+        },
+        {
+            "experiment_id": "chunk300",
+            "average_score_gap": 0.154307,
+            "questions": [
+                {
+                    "question_id": "q01",
+                    "expected_source": "doc_001",
+                    "expected_score": 0.6131595373153687,
+                    "strongest_competitor_score": null,
+                    "score_gap": null
+                },
+                {
+                    "question_id": "q02",
+                    "expected_source": "doc_002",
+                    "expected_score": 0.8570570945739746,
+                    "strongest_competitor_score": 0.4249897599220276,
+                    "score_gap": 0.432067334651947
+                },
+                {
+                    "question_id": "q03",
+                    "expected_source": "doc_003",
+                    "expected_score": 0.7590110301971436,
+                    "strongest_competitor_score": 0.41620099544525146,
+                    "score_gap": 0.3428100347518921
+                },
+                {
+                    "question_id": "q04",
+                    "expected_source": "doc_004",
+                    "expected_score": 0.6448451280593872,
+                    "strongest_competitor_score": null,
+                    "score_gap": null
+                },
+                {
+                    "question_id": "q05",
+                    "expected_source": "doc_005",
+                    "expected_score": 0.8403663635253906,
+                    "strongest_competitor_score": 0.6029267311096191,
+                    "score_gap": 0.23743963241577148
+                },
+                {
+                    "question_id": "q06",
+                    "expected_source": "doc_006",
+                    "expected_score": 0.7238729000091553,
+                    "strongest_competitor_score": 0.6708468794822693,
+                    "score_gap": 0.053026020526885986
+                },
+                {
+                    "question_id": "q07",
+                    "expected_source": "doc_007",
+                    "expected_score": 0.7626557350158691,
+                    "strongest_competitor_score": 0.7499955892562866,
+                    "score_gap": 0.01266014575958252
+                },
+                {
+                    "question_id": "q08",
+                    "expected_source": "doc_008",
+                    "expected_score": 0.7539193630218506,
+                    "strongest_competitor_score": 0.6593970656394958,
+                    "score_gap": 0.09452229738235474
+                },
+                {
+                    "question_id": "q09",
+                    "expected_source": "doc_009",
+                    "expected_score": 0.7212121486663818,
+                    "strongest_competitor_score": 0.6927224397659302,
+                    "score_gap": 0.02848970890045166
+                },
+                {
+                    "question_id": "q10",
+                    "expected_source": "doc_011",
+                    "expected_score": 0.6247421503067017,
+                    "strongest_competitor_score": 0.591305136680603,
+                    "score_gap": 0.03343701362609863
+                }
+            ]
+        },
+        {
+            "experiment_id": "top_k_5",
+            "average_score_gap": 0.178312,
+            "questions": [
+                {
+                    "question_id": "q01",
+                    "expected_source": "doc_001",
+                    "expected_score": 0.6131595373153687,
+                    "strongest_competitor_score": null,
+                    "score_gap": null
+                },
+                {
+                    "question_id": "q02",
+                    "expected_source": "doc_002",
+                    "expected_score": 0.8570570945739746,
+                    "strongest_competitor_score": 0.4526624083518982,
+                    "score_gap": 0.4043946862220764
+                },
+                {
+                    "question_id": "q03",
+                    "expected_source": "doc_003",
+                    "expected_score": 0.7590110301971436,
+                    "strongest_competitor_score": 0.41164830327033997,
+                    "score_gap": 0.3473627269268036
+                },
+                {
+                    "question_id": "q04",
+                    "expected_source": "doc_004",
+                    "expected_score": 0.6448451280593872,
+                    "strongest_competitor_score": null,
+                    "score_gap": null
+                },
+                {
+                    "question_id": "q05",
+                    "expected_source": "doc_005",
+                    "expected_score": 0.8403663635253906,
+                    "strongest_competitor_score": 0.6099304556846619,
+                    "score_gap": 0.23043590784072876
+                },
+                {
+                    "question_id": "q06",
+                    "expected_source": "doc_006",
+                    "expected_score": 0.7238729000091553,
+                    "strongest_competitor_score": 0.6077370643615723,
+                    "score_gap": 0.11613583564758301
+                },
+                {
+                    "question_id": "q07",
+                    "expected_source": "doc_007",
+                    "expected_score": 0.7626557350158691,
+                    "strongest_competitor_score": 0.7173542976379395,
+                    "score_gap": 0.04530143737792969
+                },
+                {
+                    "question_id": "q08",
+                    "expected_source": "doc_008",
+                    "expected_score": 0.7539193630218506,
+                    "strongest_competitor_score": 0.6354126930236816,
+                    "score_gap": 0.11850666999816895
+                },
+                {
+                    "question_id": "q09",
+                    "expected_source": "doc_009",
+                    "expected_score": 0.7212121486663818,
+                    "strongest_competitor_score": 0.687168300151825,
+                    "score_gap": 0.034043848514556885
+                },
+                {
+                    "question_id": "q10",
+                    "expected_source": "doc_011",
+                    "expected_score": 0.7216193079948425,
+                    "strongest_competitor_score": 0.591305136680603,
+                    "score_gap": 0.1303141713142395
+                }
+            ]
+        },
+        {
+            "experiment_id": "metadata_filter",
+            "average_score_gap": 0.173015,
+            "questions": [
+                {
+                    "question_id": "q01",
+                    "expected_source": "doc_001",
+                    "expected_score": 0.6131595373153687,
+                    "strongest_competitor_score": null,
+                    "score_gap": null
+                },
+                {
+                    "question_id": "q02",
+                    "expected_source": "doc_002",
+                    "expected_score": 0.8570570945739746,
+                    "strongest_competitor_score": 0.4356902837753296,
+                    "score_gap": 0.421366810798645
+                },
+                {
+                    "question_id": "q03",
+                    "expected_source": "doc_003",
+                    "expected_score": 0.7590110301971436,
+                    "strongest_competitor_score": null,
+                    "score_gap": null
+                },
+                {
+                    "question_id": "q04",
+                    "expected_source": "doc_004",
+                    "expected_score": 0.6448451280593872,
+                    "strongest_competitor_score": null,
+                    "score_gap": null
+                },
+                {
+                    "question_id": "q05",
+                    "expected_source": "doc_005",
+                    "expected_score": 0.8403663635253906,
+                    "strongest_competitor_score": 0.6099304556846619,
+                    "score_gap": 0.23043590784072876
+                },
+                {
+                    "question_id": "q06",
+                    "expected_source": "doc_006",
+                    "expected_score": 0.7238729000091553,
+                    "strongest_competitor_score": 0.6077370643615723,
+                    "score_gap": 0.11613583564758301
+                },
+                {
+                    "question_id": "q07",
+                    "expected_source": "doc_007",
+                    "expected_score": 0.7626557350158691,
+                    "strongest_competitor_score": 0.7173542976379395,
+                    "score_gap": 0.04530143737792969
+                },
+                {
+                    "question_id": "q08",
+                    "expected_source": "doc_008",
+                    "expected_score": 0.7539193630218506,
+                    "strongest_competitor_score": 0.6354126930236816,
+                    "score_gap": 0.11850666999816895
+                },
+                {
+                    "question_id": "q09",
+                    "expected_source": "doc_009",
+                    "expected_score": 0.7212121486663818,
+                    "strongest_competitor_score": 0.687168300151825,
+                    "score_gap": 0.034043848514556885
+                },
+                {
+                    "question_id": "q10",
+                    "expected_source": "doc_011",
+                    "expected_score": 0.7216193079948425,
+                    "strongest_competitor_score": 0.47630780935287476,
+                    "score_gap": 0.24531149864196777
+                }
+            ]
+        },
+        {
+            "experiment_id": "query_rewrite",
+            "average_score_gap": 0.202709,
+            "questions": [
+                {
+                    "question_id": "q01",
+                    "expected_source": "doc_001",
+                    "expected_score": 0.7977340221405029,
+                    "strongest_competitor_score": 0.4962366819381714,
+                    "score_gap": 0.30149734020233154
+                },
+                {
+                    "question_id": "q02",
+                    "expected_source": "doc_002",
+                    "expected_score": 0.8570570945739746,
+                    "strongest_competitor_score": 0.4526624083518982,
+                    "score_gap": 0.4043946862220764
+                },
+                {
+                    "question_id": "q03",
+                    "expected_source": "doc_003",
+                    "expected_score": 0.7590110301971436,
+                    "strongest_competitor_score": 0.41164830327033997,
+                    "score_gap": 0.3473627269268036
+                },
+                {
+                    "question_id": "q04",
+                    "expected_source": "doc_004",
+                    "expected_score": 0.6448451280593872,
+                    "strongest_competitor_score": null,
+                    "score_gap": null
+                },
+                {
+                    "question_id": "q05",
+                    "expected_source": "doc_005",
+                    "expected_score": 0.9162282943725586,
+                    "strongest_competitor_score": 0.6432735919952393,
+                    "score_gap": 0.27295470237731934
+                },
+                {
+                    "question_id": "q06",
+                    "expected_source": "doc_006",
+                    "expected_score": 0.7561188340187073,
+                    "strongest_competitor_score": 0.7153908610343933,
+                    "score_gap": 0.040727972984313965
+                },
+                {
+                    "question_id": "q07",
+                    "expected_source": "doc_007",
+                    "expected_score": 0.7893089652061462,
+                    "strongest_competitor_score": 0.7209217548370361,
+                    "score_gap": 0.06838721036911011
+                },
+                {
+                    "question_id": "q08",
+                    "expected_source": "doc_008",
+                    "expected_score": 0.7539193630218506,
+                    "strongest_competitor_score": 0.6354126930236816,
+                    "score_gap": 0.11850666999816895
+                },
+                {
+                    "question_id": "q09",
+                    "expected_source": "doc_009",
+                    "expected_score": 0.9326736927032471,
+                    "strongest_competitor_score": 0.7924361228942871,
+                    "score_gap": 0.14023756980895996
+                },
+                {
+                    "question_id": "q10",
+                    "expected_source": "doc_011",
+                    "expected_score": 0.7216193079948425,
+                    "strongest_competitor_score": 0.591305136680603,
+                    "score_gap": 0.1303141713142395
+                }
+            ]
+        }
+    ]
+}

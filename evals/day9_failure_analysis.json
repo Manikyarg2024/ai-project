@@ -1,0 +1,56 @@
+{
+  "experiment": "day9_baseline_failure_analysis",
+  "baseline_config": "configs/baseline_day9.json",
+  "questions": [
+    {
+      "question_id": "q01",
+      "question": "How do new employees get started?",
+      "expected_source": "doc_001",
+      "baseline_rank": 1,
+      "baseline_score": 0.6131595,
+      "failure_label": "broad_query",
+      "root_cause_hypothesis": "The query is broad and the phrase 'get started' can semantically match onboarding, training, or IT support content.",
+      "measurement_to_confirm": "Compare baseline retrieval with a query rewrite that explicitly mentions employee onboarding."
+    },
+    {
+      "question_id": "q05",
+      "question": "What is required when submitting business expenses?",
+      "expected_source": "doc_005",
+      "baseline_rank": 1,
+      "baseline_score": 0.8403663,
+      "failure_label": "vocabulary_mismatch",
+      "root_cause_hypothesis": "The expected document uses 'expense submission', while doc_016 uses closely related 'expense management' and 'expense claim' terminology.",
+      "measurement_to_confirm": "Compare retrieval using the original query against a query rewrite emphasizing required receipts and supporting information."
+    },
+    {
+      "question_id": "q06",
+      "question": "What should happen before code changes are merged?",
+      "expected_source": "doc_006",
+      "baseline_rank": 1,
+      "baseline_score": 0.723873,
+      "failure_label": "low_ranking",
+      "root_cause_hypothesis": "Multiple engineering documents discuss code review and merging, creating a strong semantic competitor to the expected source.",
+      "measurement_to_confirm": "Measure whether changing top_k or rewriting the query changes the rank or score gap between doc_006 and competing engineering documents."
+    },
+    {
+      "question_id": "q07",
+      "question": "How should security incidents be reported?",
+      "expected_source": "doc_007",
+      "baseline_rank": 1,
+      "baseline_score": 0.7626557,
+      "failure_label": "low_ranking",
+      "root_cause_hypothesis": "doc_013 contains a highly similar incident-reporting section, making semantic separation between the two documents difficult.",
+      "measurement_to_confirm": "Compare baseline retrieval with a security-process-specific query rewrite and measure the rank and score gap."
+    },
+    {
+      "question_id": "q09",
+      "question": "How should customer support requests be handled?",
+      "expected_source": "doc_009",
+      "baseline_rank": 1,
+      "baseline_score": 0.7212122,
+      "failure_label": "low_ranking",
+      "root_cause_hypothesis": "doc_017 contains a broader customer support workflow that is highly similar to the expected customer support routing chunk.",
+      "measurement_to_confirm": "Compare baseline retrieval with a query rewrite emphasizing categorization and assignment to the appropriate support queue."
+    }
+  ]
+}

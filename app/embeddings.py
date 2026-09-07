@@ -15,11 +15,16 @@ MODEL_NAME = "sentence-transformers/all-MiniLM-L6-v2"
 BATCH_SIZE = 16
 
 
-def load_chunks() -> list[dict[str, Any]]:
-    """Load chunks from the Day 05 JSONL dataset."""
+def load_chunks(
+    chunks_path: Path | None = None,
+) -> list[dict[str, Any]]:
+    """Load chunks from a JSONL dataset."""
+    if chunks_path is None:
+        chunks_path = CHUNKS_PATH
+
     chunks = []
 
-    with CHUNKS_PATH.open("r", encoding="utf-8") as file:
+    with chunks_path.open("r", encoding="utf-8") as file:
         for line in file:
             if line.strip():
                 chunks.append(json.loads(line))
@@ -32,14 +37,19 @@ def content_hash(content: str) -> str:
     return hashlib.sha256(content.encode("utf-8")).hexdigest()
 
 
-def load_existing_embeddings() -> dict[str, dict[str, Any]]:
+def load_existing_embeddings(
+    embeddings_path: Path | None = None,
+) -> dict[str, dict[str, Any]]:
     """Load previously generated embeddings indexed by chunk ID."""
-    if not EMBEDDINGS_PATH.exists():
+    if embeddings_path is None:
+        embeddings_path = EMBEDDINGS_PATH
+
+    if not embeddings_path.exists():
         return {}
 
     existing = {}
 
-    with EMBEDDINGS_PATH.open("r", encoding="utf-8") as file:
+    with embeddings_path.open("r", encoding="utf-8") as file:
         for line in file:
             if line.strip():
                 record = json.loads(line)
@@ -48,10 +58,19 @@ def load_existing_embeddings() -> dict[str, dict[str, Any]]:
     return existing
 
 
-def generate_embeddings() -> None:
+def generate_embeddings(
+    chunks_path: Path | None = None,
+    embeddings_path: Path | None = None,
+) -> None:
     """Generate and persist embeddings for all chunks."""
-    chunks = load_chunks()
-    existing = load_existing_embeddings()
+    if chunks_path is None:
+        chunks_path = CHUNKS_PATH
+
+    if embeddings_path is None:
+        embeddings_path = EMBEDDINGS_PATH
+
+    chunks = load_chunks(chunks_path)
+    existing = load_existing_embeddings(embeddings_path)
 
     model = SentenceTransformer(MODEL_NAME)
 
@@ -102,22 +121,28 @@ def generate_embeddings() -> None:
 
     records.sort(key=lambda record: record["chunk_id"])
 
-    EMBEDDINGS_PATH.parent.mkdir(parents=True, exist_ok=True)
+    embeddings_path.parent.mkdir(
+        parents=True,
+        exist_ok=True,
+    )
 
-    with EMBEDDINGS_PATH.open("w", encoding="utf-8") as file:
+    with embeddings_path.open("w", encoding="utf-8") as file:
         for record in records:
             file.write(json.dumps(record) + "\n")
 
-    print("=== DAY 06 EMBEDDINGS ===")
+    print("=== DAY 09 EMBEDDINGS ===")
     print(f"Chunks loaded       : {len(chunks)}")
     print(f"Embeddings generated: {generated_count}")
     print(f"Embeddings reused   : {reused_count}")
     print(f"Embedding model     : {MODEL_NAME}")
 
     if records:
-        print(f"Embedding dimension : {records[0]['embedding_dimension']}")
+        print(
+            f"Embedding dimension : "
+            f"{records[0]['embedding_dimension']}"
+        )
 
-    print(f"Output file         : {EMBEDDINGS_PATH}")
+    print(f"Output file         : {embeddings_path}")
 
 
 if __name__ == "__main__":

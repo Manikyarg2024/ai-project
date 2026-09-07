@@ -1,0 +1,15 @@
+{
+  "experiment": "day9_baseline",
+  "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+  "embedding_dimension": 384,
+  "chunk_size": 500,
+  "chunk_overlap": 50,
+  "vector_database": "FAISS",
+  "index_type": "IndexFlatIP",
+  "top_k": 3,
+  "min_score": 0.40,
+  "category_filter": null,
+  "retrieval_dataset": "datasets/retrieval_test_cases.json",
+  "index_path": "data/vector_index/index.faiss",
+  "metadata_path": "data/vector_index/metadata.json"
+}

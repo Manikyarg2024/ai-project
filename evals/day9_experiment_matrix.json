@@ -1,0 +1,43 @@
+{
+    "experiment": "day9_controlled_retrieval_experiments",
+    "baseline_config": "configs/baseline_day9.json",
+    "rule": "Change only one primary retrieval variable per experiment.",
+    "experiments": [
+        {
+            "experiment_id": "baseline",
+            "variable_changed": "none",
+            "change": "Use frozen Day 9 baseline configuration.",
+            "purpose": "Establish the reference retrieval metrics."
+        },
+        {
+            "experiment_id": "exp_chunk_size",
+            "variable_changed": "chunk_size",
+            "change": "Change chunk size from 500 to 300 while keeping overlap, top_k, filters, threshold, and embedding model unchanged.",
+            "purpose": "Test whether smaller chunks improve retrieval precision and reduce competing content."
+        },
+        {
+            "experiment_id": "exp_overlap",
+            "variable_changed": "chunk_overlap",
+            "change": "Change chunk overlap from 50 to 100 while keeping chunk size, top_k, filters, threshold, and embedding model unchanged.",
+            "purpose": "Test whether additional context continuity improves retrieval."
+        },
+        {
+            "experiment_id": "exp_top_k",
+            "variable_changed": "top_k",
+            "change": "Change top_k from 3 to 5 while keeping all other baseline settings unchanged.",
+            "purpose": "Test whether retrieving more candidates improves recall without excessive irrelevant context."
+        },
+        {
+            "experiment_id": "exp_metadata_filter",
+            "variable_changed": "category_filter",
+            "change": "Apply the expected question category as a metadata filter while keeping all other baseline settings unchanged.",
+            "purpose": "Test whether metadata filtering reduces semantically similar but incorrect documents."
+        },
+        {
+            "experiment_id": "exp_query_rewrite",
+            "variable_changed": "query",
+            "change": "Rewrite each weak question to include more specific terminology while keeping retrieval configuration unchanged.",
+            "purpose": "Test whether vocabulary alignment improves ranking of the expected source."
+        }
+    ]
+}

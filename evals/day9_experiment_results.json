@@ -1,0 +1,911 @@
+{
+    "experiment": "day9_controlled_experiments",
+    "baseline_config": "/Users/apple/Documents/ai-project/configs/baseline_day9.json",
+    "rule": "Only one primary variable is changed per experiment.",
+    "experiments": [
+        {
+            "experiment_id": "baseline",
+            "variable_changed": "none",
+            "top_k": 3,
+            "min_score": 0.4,
+            "metrics": {
+                "hit_rate": 1.0,
+                "recall_at_k": 1.0,
+                "mrr": 1.0
+            },
+            "questions": [
+                {
+                    "question_id": "q01",
+                    "question": "How do new employees get started?",
+                    "expected_source": "doc_001",
+                    "category_filter": null,
+                    "retrieved_sources": [
+                        "doc_001"
+                    ],
+                    "expected_rank": 1,
+                    "hit": true,
+                    "reciprocal_rank": 1.0
+                },
+                {
+                    "question_id": "q02",
+                    "question": "How should employees submit planned leave?",
+                    "expected_source": "doc_002",
+                    "category_filter": null,
+                    "retrieved_sources": [
+                        "doc_002",
+                        "doc_020",
+                        "doc_025"
+                    ],
+                    "expected_rank": 1,
+                    "hit": true,
+                    "reciprocal_rank": 1.0
+                },
+                {
+                    "question_id": "q03",
+                    "question": "Who should employees contact for hardware and software assistance?",
+                    "expected_source": "doc_003",
+                    "category_filter": null,
+                    "retrieved_sources": [
+                        "doc_003",
+                        "doc_017",
+                        "doc_009"
+                    ],
+                    "expected_rank": 1,
+                    "hit": true,
+                    "reciprocal_rank": 1.0
+                },
+                {
+                    "question_id": "q04",
+                    "question": "How can an employee reset their password?",
+                    "expected_source": "doc_004",
+                    "category_filter": null,
+                    "retrieved_sources": [
+                        "doc_004"
+                    ],
+                    "expected_rank": 1,
+                    "hit": true,
+                    "reciprocal_rank": 1.0
+                },
+                {
+                    "question_id": "q05",
+                    "question": "What is required when submitting business expenses?",
+                    "expected_source": "doc_005",
+                    "category_filter": null,
+                    "retrieved_sources": [
+                        "doc_005",
+                        "doc_016",
+                        "doc_016"
+                    ],
+                    "expected_rank": 1,
+                    "hit": true,
+                    "reciprocal_rank": 1.0
+                },
+                {
+                    "question_id": "q06",
+                    "question": "What should happen before code changes are merged?",
+                    "expected_source": "doc_006",
+                    "category_filter": null,
+                    "retrieved_sources": [
+                        "doc_006",
+                        "doc_022",
+                        "doc_011"
+                    ],
+                    "expected_rank": 1,
+                    "hit": true,
+                    "reciprocal_rank": 1.0
+                },
+                {
+                    "question_id": "q07",
+                    "question": "How should security incidents be reported?",
+                    "expected_source": "doc_007",
+                    "category_filter": null,
+                    "retrieved_sources": [
+                        "doc_007",
+                        "doc_013",
+                        "doc_023"
+                    ],
+                    "expected_rank": 1,
+                    "hit": true,
+                    "reciprocal_rank": 1.0
+                },
+                {
+                    "question_id": "q08",
+                    "question": "What should a project plan contain?",
+                    "expected_source": "doc_008",
+                    "category_filter": null,
+                    "retrieved_sources": [
+                        "doc_008",
+                        "doc_014",
+                        "doc_011"
+                    ],
+                    "expected_rank": 1,
+                    "hit": true,
+                    "reciprocal_rank": 1.0
+                },
+                {
+                    "question_id": "q09",
+                    "question": "How should customer support requests be handled?",
+                    "expected_source": "doc_009",
+                    "category_filter": null,
+                    "retrieved_sources": [
+                        "doc_009",
+                        "doc_017",
+                        "doc_012"
+                    ],
+                    "expected_rank": 1,
+                    "hit": true,
+                    "reciprocal_rank": 1.0
+                },
+                {
+                    "question_id": "q10",
+                    "question": "What information should be considered when planning software development?",
+                    "expected_source": "doc_011",
+                    "category_filter": null,
+                    "retrieved_sources": [
+                        "doc_011",
+                        "doc_008",
+                        "doc_014"
+                    ],
+                    "expected_rank": 1,
+                    "hit": true,
+                    "reciprocal_rank": 1.0
+                }
+            ]
+        },
+        {
+            "experiment_id": "overlap100",
+            "variable_changed": "chunk_overlap: 50 -> 100",
+            "top_k": 3,
+            "min_score": 0.4,
+            "metrics": {
+                "hit_rate": 1.0,
+                "recall_at_k": 1.0,
+                "mrr": 1.0
+            },
+            "questions": [
+                {
+                    "question_id": "q01",
+                    "question": "How do new employees get started?",
+                    "expected_source": "doc_001",
+                    "category_filter": null,
+                    "retrieved_sources": [
+                        "doc_001"
+                    ],
+                    "expected_rank": 1,
+                    "hit": true,
+                    "reciprocal_rank": 1.0
+                },
+                {
+                    "question_id": "q02",
+                    "question": "How should employees submit planned leave?",
+                    "expected_source": "doc_002",
+                    "category_filter": null,
+                    "retrieved_sources": [
+                        "doc_002",
+                        "doc_025",
+                        "doc_020"
+                    ],
+                    "expected_rank": 1,
+                    "hit": true,
+                    "reciprocal_rank": 1.0
+                },
+                {
+                    "question_id": "q03",
+                    "question": "Who should employees contact for hardware and software assistance?",
+                    "expected_source": "doc_003",
+                    "category_filter": null,
+                    "retrieved_sources": [
+                        "doc_003",
+                        "doc_012",
+                        "doc_017"
+                    ],
+                    "expected_rank": 1,
+                    "hit": true,
+                    "reciprocal_rank": 1.0
+                },
+                {
+                    "question_id": "q04",
+                    "question": "How can an employee reset their password?",
+                    "expected_source": "doc_004",
+                    "category_filter": null,
+                    "retrieved_sources": [
+                        "doc_004"
+                    ],
+                    "expected_rank": 1,
+                    "hit": true,
+                    "reciprocal_rank": 1.0
+                },
+                {
+                    "question_id": "q05",
+                    "question": "What is required when submitting business expenses?",
+                    "expected_source": "doc_005",
+                    "category_filter": null,
+                    "retrieved_sources": [
+                        "doc_005",
+                        "doc_016",
+                        "doc_016"
+                    ],
+                    "expected_rank": 1,
+                    "hit": true,
+                    "reciprocal_rank": 1.0
+                },
+                {
+                    "question_id": "q06",
+                    "question": "What should happen before code changes are merged?",
+                    "expected_source": "doc_006",
+                    "category_filter": null,
+                    "retrieved_sources": [
+                        "doc_006",
+                        "doc_022",
+                        "doc_011"
+                    ],
+                    "expected_rank": 1,
+                    "hit": true,
+                    "reciprocal_rank": 1.0
+                },
+                {
+                    "question_id": "q07",
+                    "question": "How should security incidents be reported?",
+                    "expected_source": "doc_007",
+                    "category_filter": null,
+                    "retrieved_sources": [
+                        "doc_007",
+                        "doc_013",
+                        "doc_012"
+                    ],
+                    "expected_rank": 1,
+                    "hit": true,
+                    "reciprocal_rank": 1.0
+                },
+                {
+                    "question_id": "q08",
+                    "question": "What should a project plan contain?",
+                    "expected_source": "doc_008",
+                    "category_filter": null,
+                    "retrieved_sources": [
+                        "doc_008",
+                        "doc_014",
+                        "doc_014"
+                    ],
+                    "expected_rank": 1,
+                    "hit": true,
+                    "reciprocal_rank": 1.0
+                },
+                {
+                    "question_id": "q09",
+                    "question": "How should customer support requests be handled?",
+                    "expected_source": "doc_009",
+                    "category_filter": null,
+                    "retrieved_sources": [
+                        "doc_009",
+                        "doc_017",
+                        "doc_012"
+                    ],
+                    "expected_rank": 1,
+                    "hit": true,
+                    "reciprocal_rank": 1.0
+                },
+                {
+                    "question_id": "q10",
+                    "question": "What information should be considered when planning software development?",
+                    "expected_source": "doc_011",
+                    "category_filter": null,
+                    "retrieved_sources": [
+                        "doc_011",
+                        "doc_014",
+                        "doc_008"
+                    ],
+                    "expected_rank": 1,
+                    "hit": true,
+                    "reciprocal_rank": 1.0
+                }
+            ]
+        },
+        {
+            "experiment_id": "chunk300",
+            "variable_changed": "chunk_size: 500 -> 300",
+            "top_k": 3,
+            "min_score": 0.4,
+            "metrics": {
+                "hit_rate": 1.0,
+                "recall_at_k": 1.0,
+                "mrr": 1.0
+            },
+            "questions": [
+                {
+                    "question_id": "q01",
+                    "question": "How do new employees get started?",
+                    "expected_source": "doc_001",
+                    "category_filter": null,
+                    "retrieved_sources": [
+                        "doc_001"
+                    ],
+                    "expected_rank": 1,
+                    "hit": true,
+                    "reciprocal_rank": 1.0
+                },
+                {
+                    "question_id": "q02",
+                    "question": "How should employees submit planned leave?",
+                    "expected_source": "doc_002",
+                    "category_filter": null,
+                    "retrieved_sources": [
+                        "doc_002",
+                        "doc_020",
+                        "doc_025"
+                    ],
+                    "expected_rank": 1,
+                    "hit": true,
+                    "reciprocal_rank": 1.0
+                },
+                {
+                    "question_id": "q03",
+                    "question": "Who should employees contact for hardware and software assistance?",
+                    "expected_source": "doc_003",
+                    "category_filter": null,
+                    "retrieved_sources": [
+                        "doc_003",
+                        "doc_017",
+                        "doc_009"
+                    ],
+                    "expected_rank": 1,
+                    "hit": true,
+                    "reciprocal_rank": 1.0
+                },
+                {
+                    "question_id": "q04",
+                    "question": "How can an employee reset their password?",
+                    "expected_source": "doc_004",
+                    "category_filter": null,
+                    "retrieved_sources": [
+                        "doc_004"
+                    ],
+                    "expected_rank": 1,
+                    "hit": true,
+                    "reciprocal_rank": 1.0
+                },
+                {
+                    "question_id": "q05",
+                    "question": "What is required when submitting business expenses?",
+                    "expected_source": "doc_005",
+                    "category_filter": null,
+                    "retrieved_sources": [
+                        "doc_005",
+                        "doc_016",
+                        "doc_016"
+                    ],
+                    "expected_rank": 1,
+                    "hit": true,
+                    "reciprocal_rank": 1.0
+                },
+                {
+                    "question_id": "q06",
+                    "question": "What should happen before code changes are merged?",
+                    "expected_source": "doc_006",
+                    "category_filter": null,
+                    "retrieved_sources": [
+                        "doc_006",
+                        "doc_022",
+                        "doc_011"
+                    ],
+                    "expected_rank": 1,
+                    "hit": true,
+                    "reciprocal_rank": 1.0
+                },
+                {
+                    "question_id": "q07",
+                    "question": "How should security incidents be reported?",
+                    "expected_source": "doc_007",
+                    "category_filter": null,
+                    "retrieved_sources": [
+                        "doc_007",
+                        "doc_013",
+                        "doc_012"
+                    ],
+                    "expected_rank": 1,
+                    "hit": true,
+                    "reciprocal_rank": 1.0
+                },
+                {
+                    "question_id": "q08",
+                    "question": "What should a project plan contain?",
+                    "expected_source": "doc_008",
+                    "category_filter": null,
+                    "retrieved_sources": [
+                        "doc_008",
+                        "doc_014",
+                        "doc_011"
+                    ],
+                    "expected_rank": 1,
+                    "hit": true,
+                    "reciprocal_rank": 1.0
+                },
+                {
+                    "question_id": "q09",
+                    "question": "How should customer support requests be handled?",
+                    "expected_source": "doc_009",
+                    "category_filter": null,
+                    "retrieved_sources": [
+                        "doc_009",
+                        "doc_017",
+                        "doc_012"
+                    ],
+                    "expected_rank": 1,
+                    "hit": true,
+                    "reciprocal_rank": 1.0
+                },
+                {
+                    "question_id": "q10",
+                    "question": "What information should be considered when planning software development?",
+                    "expected_source": "doc_011",
+                    "category_filter": null,
+                    "retrieved_sources": [
+                        "doc_011",
+                        "doc_008",
+                        "doc_014"
+                    ],
+                    "expected_rank": 1,
+                    "hit": true,
+                    "reciprocal_rank": 1.0
+                }
+            ]
+        },
+        {
+            "experiment_id": "top_k_5",
+            "variable_changed": "top_k: 3 -> 5",
+            "top_k": 5,
+            "min_score": 0.4,
+            "metrics": {
+                "hit_rate": 1.0,
+                "recall_at_k": 1.0,
+                "mrr": 1.0
+            },
+            "questions": [
+                {
+                    "question_id": "q01",
+                    "question": "How do new employees get started?",
+                    "expected_source": "doc_001",
+                    "category_filter": null,
+                    "retrieved_sources": [
+                        "doc_001"
+                    ],
+                    "expected_rank": 1,
+                    "hit": true,
+                    "reciprocal_rank": 1.0
+                },
+                {
+                    "question_id": "q02",
+                    "question": "How should employees submit planned leave?",
+                    "expected_source": "doc_002",
+                    "category_filter": null,
+                    "retrieved_sources": [
+                        "doc_002",
+                        "doc_020",
+                        "doc_025",
+                        "doc_026",
+                        "doc_027"
+                    ],
+                    "expected_rank": 1,
+                    "hit": true,
+                    "reciprocal_rank": 1.0
+                },
+                {
+                    "question_id": "q03",
+                    "question": "Who should employees contact for hardware and software assistance?",
+                    "expected_source": "doc_003",
+                    "category_filter": null,
+                    "retrieved_sources": [
+                        "doc_003",
+                        "doc_017",
+                        "doc_009"
+                    ],
+                    "expected_rank": 1,
+                    "hit": true,
+                    "reciprocal_rank": 1.0
+                },
+                {
+                    "question_id": "q04",
+                    "question": "How can an employee reset their password?",
+                    "expected_source": "doc_004",
+                    "category_filter": null,
+                    "retrieved_sources": [
+                        "doc_004"
+                    ],
+                    "expected_rank": 1,
+                    "hit": true,
+                    "reciprocal_rank": 1.0
+                },
+                {
+                    "question_id": "q05",
+                    "question": "What is required when submitting business expenses?",
+                    "expected_source": "doc_005",
+                    "category_filter": null,
+                    "retrieved_sources": [
+                        "doc_005",
+                        "doc_016",
+                        "doc_016"
+                    ],
+                    "expected_rank": 1,
+                    "hit": true,
+                    "reciprocal_rank": 1.0
+                },
+                {
+                    "question_id": "q06",
+                    "question": "What should happen before code changes are merged?",
+                    "expected_source": "doc_006",
+                    "category_filter": null,
+                    "retrieved_sources": [
+                        "doc_006",
+                        "doc_022",
+                        "doc_011",
+                        "doc_011"
+                    ],
+                    "expected_rank": 1,
+                    "hit": true,
+                    "reciprocal_rank": 1.0
+                },
+                {
+                    "question_id": "q07",
+                    "question": "How should security incidents be reported?",
+                    "expected_source": "doc_007",
+                    "category_filter": null,
+                    "retrieved_sources": [
+                        "doc_007",
+                        "doc_013",
+                        "doc_023",
+                        "doc_029",
+                        "doc_012"
+                    ],
+                    "expected_rank": 1,
+                    "hit": true,
+                    "reciprocal_rank": 1.0
+                },
+                {
+                    "question_id": "q08",
+                    "question": "What should a project plan contain?",
+                    "expected_source": "doc_008",
+                    "category_filter": null,
+                    "retrieved_sources": [
+                        "doc_008",
+                        "doc_014",
+                        "doc_011",
+                        "doc_014",
+                        "doc_014"
+                    ],
+                    "expected_rank": 1,
+                    "hit": true,
+                    "reciprocal_rank": 1.0
+                },
+                {
+                    "question_id": "q09",
+                    "question": "How should customer support requests be handled?",
+                    "expected_source": "doc_009",
+                    "category_filter": null,
+                    "retrieved_sources": [
+                        "doc_009",
+                        "doc_017",
+                        "doc_012",
+                        "doc_017",
+                        "doc_003"
+                    ],
+                    "expected_rank": 1,
+                    "hit": true,
+                    "reciprocal_rank": 1.0
+                },
+                {
+                    "question_id": "q10",
+                    "question": "What information should be considered when planning software development?",
+                    "expected_source": "doc_011",
+                    "category_filter": null,
+                    "retrieved_sources": [
+                        "doc_011",
+                        "doc_008",
+                        "doc_014",
+                        "doc_014",
+                        "doc_027"
+                    ],
+                    "expected_rank": 1,
+                    "hit": true,
+                    "reciprocal_rank": 1.0
+                }
+            ]
+        },
+        {
+            "experiment_id": "metadata_filter",
+            "variable_changed": "category_filter: expected document category",
+            "top_k": 3,
+            "min_score": 0.4,
+            "metrics": {
+                "hit_rate": 1.0,
+                "recall_at_k": 1.0,
+                "mrr": 1.0
+            },
+            "questions": [
+                {
+                    "question_id": "q01",
+                    "question": "How do new employees get started?",
+                    "expected_source": "doc_001",
+                    "category_filter": "HR",
+                    "retrieved_sources": [
+                        "doc_001"
+                    ],
+                    "expected_rank": 1,
+                    "hit": true,
+                    "reciprocal_rank": 1.0
+                },
+                {
+                    "question_id": "q02",
+                    "question": "How should employees submit planned leave?",
+                    "expected_source": "doc_002",
+                    "category_filter": "HR",
+                    "retrieved_sources": [
+                        "doc_002",
+                        "doc_025"
+                    ],
+                    "expected_rank": 1,
+                    "hit": true,
+                    "reciprocal_rank": 1.0
+                },
+                {
+                    "question_id": "q03",
+                    "question": "Who should employees contact for hardware and software assistance?",
+                    "expected_source": "doc_003",
+                    "category_filter": "IT",
+                    "retrieved_sources": [
+                        "doc_003"
+                    ],
+                    "expected_rank": 1,
+                    "hit": true,
+                    "reciprocal_rank": 1.0
+                },
+                {
+                    "question_id": "q04",
+                    "question": "How can an employee reset their password?",
+                    "expected_source": "doc_004",
+                    "category_filter": "Security",
+                    "retrieved_sources": [
+                        "doc_004"
+                    ],
+                    "expected_rank": 1,
+                    "hit": true,
+                    "reciprocal_rank": 1.0
+                },
+                {
+                    "question_id": "q05",
+                    "question": "What is required when submitting business expenses?",
+                    "expected_source": "doc_005",
+                    "category_filter": "Finance",
+                    "retrieved_sources": [
+                        "doc_005",
+                        "doc_016",
+                        "doc_016"
+                    ],
+                    "expected_rank": 1,
+                    "hit": true,
+                    "reciprocal_rank": 1.0
+                },
+                {
+                    "question_id": "q06",
+                    "question": "What should happen before code changes are merged?",
+                    "expected_source": "doc_006",
+                    "category_filter": "Engineering",
+                    "retrieved_sources": [
+                        "doc_006",
+                        "doc_022",
+                        "doc_011"
+                    ],
+                    "expected_rank": 1,
+                    "hit": true,
+                    "reciprocal_rank": 1.0
+                },
+                {
+                    "question_id": "q07",
+                    "question": "How should security incidents be reported?",
+                    "expected_source": "doc_007",
+                    "category_filter": "Security",
+                    "retrieved_sources": [
+                        "doc_007",
+                        "doc_013",
+                        "doc_029"
+                    ],
+                    "expected_rank": 1,
+                    "hit": true,
+                    "reciprocal_rank": 1.0
+                },
+                {
+                    "question_id": "q08",
+                    "question": "What should a project plan contain?",
+                    "expected_source": "doc_008",
+                    "category_filter": "Project Management",
+                    "retrieved_sources": [
+                        "doc_008",
+                        "doc_014",
+                        "doc_014"
+                    ],
+                    "expected_rank": 1,
+                    "hit": true,
+                    "reciprocal_rank": 1.0
+                },
+                {
+                    "question_id": "q09",
+                    "question": "How should customer support requests be handled?",
+                    "expected_source": "doc_009",
+                    "category_filter": "Support",
+                    "retrieved_sources": [
+                        "doc_009",
+                        "doc_017",
+                        "doc_017"
+                    ],
+                    "expected_rank": 1,
+                    "hit": true,
+                    "reciprocal_rank": 1.0
+                },
+                {
+                    "question_id": "q10",
+                    "question": "What information should be considered when planning software development?",
+                    "expected_source": "doc_011",
+                    "category_filter": "Engineering",
+                    "retrieved_sources": [
+                        "doc_011",
+                        "doc_027",
+                        "doc_011"
+                    ],
+                    "expected_rank": 1,
+                    "hit": true,
+                    "reciprocal_rank": 1.0
+                }
+            ]
+        },
+        {
+            "experiment_id": "query_rewrite",
+            "variable_changed": "query: rewrite weak questions",
+            "top_k": 3,
+            "min_score": 0.4,
+            "metrics": {
+                "hit_rate": 1.0,
+                "recall_at_k": 1.0,
+                "mrr": 1.0
+            },
+            "questions": [
+                {
+                    "question_id": "q01",
+                    "question": "What are the employee onboarding steps for new employees?",
+                    "expected_source": "doc_001",
+                    "category_filter": null,
+                    "retrieved_sources": [
+                        "doc_001",
+                        "doc_025",
+                        "doc_030"
+                    ],
+                    "expected_rank": 1,
+                    "hit": true,
+                    "reciprocal_rank": 1.0
+                },
+                {
+                    "question_id": "q02",
+                    "question": "How should employees submit planned leave?",
+                    "expected_source": "doc_002",
+                    "category_filter": null,
+                    "retrieved_sources": [
+                        "doc_002",
+                        "doc_020",
+                        "doc_025"
+                    ],
+                    "expected_rank": 1,
+                    "hit": true,
+                    "reciprocal_rank": 1.0
+                },
+                {
+                    "question_id": "q03",
+                    "question": "Who should employees contact for hardware and software assistance?",
+                    "expected_source": "doc_003",
+                    "category_filter": null,
+                    "retrieved_sources": [
+                        "doc_003",
+                        "doc_017",
+                        "doc_009"
+                    ],
+                    "expected_rank": 1,
+                    "hit": true,
+                    "reciprocal_rank": 1.0
+                },
+                {
+                    "question_id": "q04",
+                    "question": "How can an employee reset their password?",
+                    "expected_source": "doc_004",
+                    "category_filter": null,
+                    "retrieved_sources": [
+                        "doc_004"
+                    ],
+                    "expected_rank": 1,
+                    "hit": true,
+                    "reciprocal_rank": 1.0
+                },
+                {
+                    "question_id": "q05",
+                    "question": "What receipts and supporting information are required when submitting business expenses?",
+                    "expected_source": "doc_005",
+                    "category_filter": null,
+                    "retrieved_sources": [
+                        "doc_005",
+                        "doc_016",
+                        "doc_016"
+                    ],
+                    "expected_rank": 1,
+                    "hit": true,
+                    "reciprocal_rank": 1.0
+                },
+                {
+                    "question_id": "q06",
+                    "question": "What code review and approval steps must happen before code changes are merged?",
+                    "expected_source": "doc_006",
+                    "category_filter": null,
+                    "retrieved_sources": [
+                        "doc_006",
+                        "doc_022",
+                        "doc_011"
+                    ],
+                    "expected_rank": 1,
+                    "hit": true,
+                    "reciprocal_rank": 1.0
+                },
+                {
+                    "question_id": "q07",
+                    "question": "What is the required security incident reporting process and where should security incidents be reported?",
+                    "expected_source": "doc_007",
+                    "category_filter": null,
+                    "retrieved_sources": [
+                        "doc_007",
+                        "doc_013",
+                        "doc_029"
+                    ],
+                    "expected_rank": 1,
+                    "hit": true,
+                    "reciprocal_rank": 1.0
+                },
+                {
+                    "question_id": "q08",
+                    "question": "What should a project plan contain?",
+                    "expected_source": "doc_008",
+                    "category_filter": null,
+                    "retrieved_sources": [
+                        "doc_008",
+                        "doc_014",
+                        "doc_011"
+                    ],
+                    "expected_rank": 1,
+                    "hit": true,
+                    "reciprocal_rank": 1.0
+                },
+                {
+                    "question_id": "q09",
+                    "question": "How should customer support requests be categorized and assigned to the appropriate support queue?",
+                    "expected_source": "doc_009",
+                    "category_filter": null,
+                    "retrieved_sources": [
+                        "doc_009",
+                        "doc_017",
+                        "doc_017"
+                    ],
+                    "expected_rank": 1,
+                    "hit": true,
+                    "reciprocal_rank": 1.0
+                },
+                {
+                    "question_id": "q10",
+                    "question": "What information should be considered when planning software development?",
+                    "expected_source": "doc_011",
+                    "category_filter": null,
+                    "retrieved_sources": [
+                        "doc_011",
+                        "doc_008",
+                        "doc_014"
+                    ],
+                    "expected_rank": 1,
+                    "hit": true,
+                    "reciprocal_rank": 1.0
+                }
+            ]
+        }
+    ]
+}

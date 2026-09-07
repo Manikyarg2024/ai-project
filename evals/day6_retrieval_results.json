@@ -31,7 +31,7 @@
         "team": "Learning and Development"
       },
       {
-        "score": 0.3377622067928314,
+        "score": 0.33776217699050903,
         "chunk_id": "doc_003_chunk_000",
         "document_id": "doc_003",
         "title": "IT Support",
@@ -52,7 +52,7 @@
     "passed": true,
     "results": [
       {
-        "score": 0.8570571541786194,
+        "score": 0.8570570945739746,
         "chunk_id": "doc_002_chunk_000",
         "document_id": "doc_002",
         "title": "Leave Policy",
@@ -76,7 +76,7 @@
         "team": "Business Operations"
       },
       {
-        "score": 0.43569034337997437,
+        "score": 0.4356902837753296,
         "chunk_id": "doc_025_chunk_000",
         "document_id": "doc_025",
         "title": "Training Management",
@@ -97,7 +97,7 @@
     "passed": true,
     "results": [
       {
-        "score": 0.759010910987854,
+        "score": 0.7590110301971436,
         "chunk_id": "doc_003_chunk_000",
         "document_id": "doc_003",
         "title": "IT Support",
@@ -109,7 +109,7 @@
         "team": "IT Support"
       },
       {
-        "score": 0.41164833307266235,
+        "score": 0.41164830327033997,
         "chunk_id": "doc_017_chunk_001",
         "document_id": "doc_017",
         "title": "Customer Support Process",
@@ -121,7 +121,7 @@
         "team": "Customer Support"
       },
       {
-        "score": 0.40126365423202515,
+        "score": 0.40126362442970276,
         "chunk_id": "doc_009_chunk_000",
         "document_id": "doc_009",
         "title": "Customer Support",
@@ -154,7 +154,7 @@
         "team": "IT Support"
       },
       {
-        "score": 0.3972000181674957,
+        "score": 0.3972000479698181,
         "chunk_id": "doc_003_chunk_000",
         "document_id": "doc_003",
         "title": "IT Support",
@@ -187,7 +187,7 @@
     "passed": true,
     "results": [
       {
-        "score": 0.8403664827346802,
+        "score": 0.8403663635253906,
         "chunk_id": "doc_005_chunk_000",
         "document_id": "doc_005",
         "title": "Expense Submission",
@@ -199,7 +199,7 @@
         "team": "Finance Operations"
       },
       {
-        "score": 0.6099305152893066,
+        "score": 0.6099304556846619,
         "chunk_id": "doc_016_chunk_000",
         "document_id": "doc_016",
         "title": "Expense Management Process",
@@ -232,7 +232,7 @@
     "passed": true,
     "results": [
       {
-        "score": 0.7238730192184448,
+        "score": 0.7238729000091553,
         "chunk_id": "doc_006_chunk_000",
         "document_id": "doc_006",
         "title": "Code Review",
@@ -256,7 +256,7 @@
         "team": "Software Engineering"
       },
       {
-        "score": 0.4368204176425934,
+        "score": 0.4368203580379486,
         "chunk_id": "doc_011_chunk_001",
         "document_id": "doc_011",
         "title": "Software Development Guidelines",
@@ -277,7 +277,7 @@
     "passed": true,
     "results": [
       {
-        "score": 0.7626556754112244,
+        "score": 0.7626557350158691,
         "chunk_id": "doc_007_chunk_000",
         "document_id": "doc_007",
         "title": "Incident Reporting",
@@ -322,7 +322,7 @@
     "passed": true,
     "results": [
       {
-        "score": 0.7539193034172058,
+        "score": 0.7539193630218506,
         "chunk_id": "doc_008_chunk_000",
         "document_id": "doc_008",
         "title": "Project Planning",
@@ -367,7 +367,7 @@
     "passed": true,
     "results": [
       {
-        "score": 0.7212122082710266,
+        "score": 0.7212121486663818,
         "chunk_id": "doc_009_chunk_000",
         "document_id": "doc_009",
         "title": "Customer Support",

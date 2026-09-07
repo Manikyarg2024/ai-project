@@ -15,11 +15,16 @@ INDEX_PATH = INDEX_DIR / "index.faiss"
 METADATA_PATH = INDEX_DIR / "metadata.json"
 
 
-def load_embeddings() -> list[dict[str, Any]]:
+def load_embeddings(
+    embeddings_path: Path | None = None,
+) -> list[dict[str, Any]]:
     """Load embedding records from JSONL."""
+    if embeddings_path is None:
+        embeddings_path = EMBEDDINGS_PATH
+
     records = []
 
-    with EMBEDDINGS_PATH.open("r", encoding="utf-8") as file:
+    with embeddings_path.open("r", encoding="utf-8") as file:
         for line in file:
             if line.strip():
                 records.append(json.loads(line))
@@ -27,9 +32,18 @@ def load_embeddings() -> list[dict[str, Any]]:
     return records
 
 
-def build_index() -> None:
+def build_index(
+    embeddings_path: Path | None = None,
+    index_dir: Path | None = None,
+) -> None:
     """Build and persist the FAISS vector index."""
-    records = load_embeddings()
+    if embeddings_path is None:
+        embeddings_path = EMBEDDINGS_PATH
+
+    if index_dir is None:
+        index_dir = INDEX_DIR
+
+    records = load_embeddings(embeddings_path)
 
     if not records:
         raise ValueError("No embeddings found.")
@@ -45,9 +59,18 @@ def build_index() -> None:
 
     index.add(vectors)
 
-    INDEX_DIR.mkdir(parents=True, exist_ok=True)
+    index_dir.mkdir(
+        parents=True,
+        exist_ok=True,
+    )
 
-    faiss.write_index(index, str(INDEX_PATH))
+    index_path = index_dir / "index.faiss"
+    metadata_path = index_dir / "metadata.json"
+
+    faiss.write_index(
+        index,
+        str(index_path),
+    )
 
     metadata = []
 
@@ -66,16 +89,23 @@ def build_index() -> None:
             }
         )
 
-    with METADATA_PATH.open("w", encoding="utf-8") as file:
-        json.dump(metadata, file, indent=2)
+    with metadata_path.open(
+        "w",
+        encoding="utf-8",
+    ) as file:
+        json.dump(
+            metadata,
+            file,
+            indent=2,
+        )
 
-    print("=== DAY 06 VECTOR INDEX ===")
-    print(f"Vectors loaded : {len(records)}")
+    print("=== DAY 09 VECTOR INDEX ===")
+    print(f"Vectors loaded  : {len(records)}")
     print(f"Vector dimension: {dimension}")
     print(f"Index type      : FAISS IndexFlatIP")
     print(f"Index size      : {index.ntotal}")
-    print(f"Index file      : {INDEX_PATH}")
-    print(f"Metadata file   : {METADATA_PATH}")
+    print(f"Index file      : {index_path}")
+    print(f"Metadata file   : {metadata_path}")
 
 
 if __name__ == "__main__":
