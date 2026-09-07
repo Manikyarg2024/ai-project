@@ -1,0 +1,1661 @@
+{
+  "experiment": "day10_advanced_retrieval",
+  "dataset": "/Users/apple/Documents/ai-project/datasets/retrieval_test_cases.json",
+  "top_k": 3,
+  "candidate_k": 10,
+  "min_score": 0.0,
+  "experiments": [
+    {
+      "experiment_id": "baseline",
+      "description": "Frozen Day 09 baseline vector retrieval",
+      "metrics": {
+        "hit_rate": 1.0,
+        "recall_at_k": 1.0,
+        "mrr": 1.0,
+        "average_score_gap": 0.191946,
+        "average_latency_ms": 255.933
+      },
+      "questions": [
+        {
+          "question_id": "q01",
+          "question": "How do new employees get started?",
+          "expected_source": "doc_001",
+          "retrieved_sources": [
+            "doc_001",
+            "doc_025",
+            "doc_003"
+          ],
+          "expected_rank": 1,
+          "hit": true,
+          "reciprocal_rank": 1.0,
+          "expected_original_score": 0.6131595373153687,
+          "competitor_original_score": 0.367844820022583,
+          "score_gap": 0.24531471729278564,
+          "latency_ms": 2047.611,
+          "results": [
+            {
+              "document_id": "doc_001",
+              "chunk_id": "doc_001_chunk_000",
+              "original_score": 0.6131595373153687,
+              "final_score": 0.6131595373153687,
+              "lexical_score": null
+            },
+            {
+              "document_id": "doc_025",
+              "chunk_id": "doc_025_chunk_000",
+              "original_score": 0.367844820022583,
+              "final_score": 0.367844820022583,
+              "lexical_score": null
+            },
+            {
+              "document_id": "doc_003",
+              "chunk_id": "doc_003_chunk_000",
+              "original_score": 0.33776217699050903,
+              "final_score": 0.33776217699050903,
+              "lexical_score": null
+            }
+          ]
+        },
+        {
+          "question_id": "q02",
+          "question": "How should employees submit planned leave?",
+          "expected_source": "doc_002",
+          "retrieved_sources": [
+            "doc_002",
+            "doc_020",
+            "doc_025"
+          ],
+          "expected_rank": 1,
+          "hit": true,
+          "reciprocal_rank": 1.0,
+          "expected_original_score": 0.8570570945739746,
+          "competitor_original_score": 0.4526624083518982,
+          "score_gap": 0.4043946862220764,
+          "latency_ms": 30.88,
+          "results": [
+            {
+              "document_id": "doc_002",
+              "chunk_id": "doc_002_chunk_000",
+              "original_score": 0.8570570945739746,
+              "final_score": 0.8570570945739746,
+              "lexical_score": null
+            },
+            {
+              "document_id": "doc_020",
+              "chunk_id": "doc_020_chunk_001",
+              "original_score": 0.4526624083518982,
+              "final_score": 0.4526624083518982,
+              "lexical_score": null
+            },
+            {
+              "document_id": "doc_025",
+              "chunk_id": "doc_025_chunk_000",
+              "original_score": 0.4356902837753296,
+              "final_score": 0.4356902837753296,
+              "lexical_score": null
+            }
+          ]
+        },
+        {
+          "question_id": "q03",
+          "question": "Who should employees contact for hardware and software assistance?",
+          "expected_source": "doc_003",
+          "retrieved_sources": [
+            "doc_003",
+            "doc_017",
+            "doc_009"
+          ],
+          "expected_rank": 1,
+          "hit": true,
+          "reciprocal_rank": 1.0,
+          "expected_original_score": 0.7590110301971436,
+          "competitor_original_score": 0.41164830327033997,
+          "score_gap": 0.3473627269268036,
+          "latency_ms": 118.549,
+          "results": [
+            {
+              "document_id": "doc_003",
+              "chunk_id": "doc_003_chunk_000",
+              "original_score": 0.7590110301971436,
+              "final_score": 0.7590110301971436,
+              "lexical_score": null
+            },
+            {
+              "document_id": "doc_017",
+              "chunk_id": "doc_017_chunk_001",
+              "original_score": 0.41164830327033997,
+              "final_score": 0.41164830327033997,
+              "lexical_score": null
+            },
+            {
+              "document_id": "doc_009",
+              "chunk_id": "doc_009_chunk_000",
+              "original_score": 0.40126362442970276,
+              "final_score": 0.40126362442970276,
+              "lexical_score": null
+            }
+          ]
+        },
+        {
+          "question_id": "q04",
+          "question": "How can an employee reset their password?",
+          "expected_source": "doc_004",
+          "retrieved_sources": [
+            "doc_004",
+            "doc_003",
+            "doc_013"
+          ],
+          "expected_rank": 1,
+          "hit": true,
+          "reciprocal_rank": 1.0,
+          "expected_original_score": 0.6448451280593872,
+          "competitor_original_score": 0.3972000479698181,
+          "score_gap": 0.2476450800895691,
+          "latency_ms": 105.935,
+          "results": [
+            {
+              "document_id": "doc_004",
+              "chunk_id": "doc_004_chunk_000",
+              "original_score": 0.6448451280593872,
+              "final_score": 0.6448451280593872,
+              "lexical_score": null
+            },
+            {
+              "document_id": "doc_003",
+              "chunk_id": "doc_003_chunk_000",
+              "original_score": 0.3972000479698181,
+              "final_score": 0.3972000479698181,
+              "lexical_score": null
+            },
+            {
+              "document_id": "doc_013",
+              "chunk_id": "doc_013_chunk_000",
+              "original_score": 0.327190101146698,
+              "final_score": 0.327190101146698,
+              "lexical_score": null
+            }
+          ]
+        },
+        {
+          "question_id": "q05",
+          "question": "What is required when submitting business expenses?",
+          "expected_source": "doc_005",
+          "retrieved_sources": [
+            "doc_005",
+            "doc_016",
+            "doc_016"
+          ],
+          "expected_rank": 1,
+          "hit": true,
+          "reciprocal_rank": 1.0,
+          "expected_original_score": 0.8403663635253906,
+          "competitor_original_score": 0.6099304556846619,
+          "score_gap": 0.23043590784072876,
+          "latency_ms": 117.928,
+          "results": [
+            {
+              "document_id": "doc_005",
+              "chunk_id": "doc_005_chunk_000",
+              "original_score": 0.8403663635253906,
+              "final_score": 0.8403663635253906,
+              "lexical_score": null
+            },
+            {
+              "document_id": "doc_016",
+              "chunk_id": "doc_016_chunk_000",
+              "original_score": 0.6099304556846619,
+              "final_score": 0.6099304556846619,
+              "lexical_score": null
+            },
+            {
+              "document_id": "doc_016",
+              "chunk_id": "doc_016_chunk_001",
+              "original_score": 0.5353062748908997,
+              "final_score": 0.5353062748908997,
+              "lexical_score": null
+            }
+          ]
+        },
+        {
+          "question_id": "q06",
+          "question": "What should happen before code changes are merged?",
+          "expected_source": "doc_006",
+          "retrieved_sources": [
+            "doc_006",
+            "doc_022",
+            "doc_011"
+          ],
+          "expected_rank": 1,
+          "hit": true,
+          "reciprocal_rank": 1.0,
+          "expected_original_score": 0.7238729000091553,
+          "competitor_original_score": 0.6077370643615723,
+          "score_gap": 0.11613583564758301,
+          "latency_ms": 27.5,
+          "results": [
+            {
+              "document_id": "doc_006",
+              "chunk_id": "doc_006_chunk_000",
+              "original_score": 0.7238729000091553,
+              "final_score": 0.7238729000091553,
+              "lexical_score": null
+            },
+            {
+              "document_id": "doc_022",
+              "chunk_id": "doc_022_chunk_001",
+              "original_score": 0.6077370643615723,
+              "final_score": 0.6077370643615723,
+              "lexical_score": null
+            },
+            {
+              "document_id": "doc_011",
+              "chunk_id": "doc_011_chunk_001",
+              "original_score": 0.4368203580379486,
+              "final_score": 0.4368203580379486,
+              "lexical_score": null
+            }
+          ]
+        },
+        {
+          "question_id": "q07",
+          "question": "How should security incidents be reported?",
+          "expected_source": "doc_007",
+          "retrieved_sources": [
+            "doc_007",
+            "doc_013",
+            "doc_023"
+          ],
+          "expected_rank": 1,
+          "hit": true,
+          "reciprocal_rank": 1.0,
+          "expected_original_score": 0.7626557350158691,
+          "competitor_original_score": 0.7173542976379395,
+          "score_gap": 0.04530143737792969,
+          "latency_ms": 27.137,
+          "results": [
+            {
+              "document_id": "doc_007",
+              "chunk_id": "doc_007_chunk_000",
+              "original_score": 0.7626557350158691,
+              "final_score": 0.7626557350158691,
+              "lexical_score": null
+            },
+            {
+              "document_id": "doc_013",
+              "chunk_id": "doc_013_chunk_002",
+              "original_score": 0.7173542976379395,
+              "final_score": 0.7173542976379395,
+              "lexical_score": null
+            },
+            {
+              "document_id": "doc_023",
+              "chunk_id": "doc_023_chunk_001",
+              "original_score": 0.625401496887207,
+              "final_score": 0.625401496887207,
+              "lexical_score": null
+            }
+          ]
+        },
+        {
+          "question_id": "q08",
+          "question": "What should a project plan contain?",
+          "expected_source": "doc_008",
+          "retrieved_sources": [
+            "doc_008",
+            "doc_014",
+            "doc_011"
+          ],
+          "expected_rank": 1,
+          "hit": true,
+          "reciprocal_rank": 1.0,
+          "expected_original_score": 0.7539193630218506,
+          "competitor_original_score": 0.6354126930236816,
+          "score_gap": 0.11850666999816895,
+          "latency_ms": 32.379,
+          "results": [
+            {
+              "document_id": "doc_008",
+              "chunk_id": "doc_008_chunk_000",
+              "original_score": 0.7539193630218506,
+              "final_score": 0.7539193630218506,
+              "lexical_score": null
+            },
+            {
+              "document_id": "doc_014",
+              "chunk_id": "doc_014_chunk_000",
+              "original_score": 0.6354126930236816,
+              "final_score": 0.6354126930236816,
+              "lexical_score": null
+            },
+            {
+              "document_id": "doc_011",
+              "chunk_id": "doc_011_chunk_000",
+              "original_score": 0.5472500324249268,
+              "final_score": 0.5472500324249268,
+              "lexical_score": null
+            }
+          ]
+        },
+        {
+          "question_id": "q09",
+          "question": "How should customer support requests be handled?",
+          "expected_source": "doc_009",
+          "retrieved_sources": [
+            "doc_009",
+            "doc_017",
+            "doc_012"
+          ],
+          "expected_rank": 1,
+          "hit": true,
+          "reciprocal_rank": 1.0,
+          "expected_original_score": 0.7212121486663818,
+          "competitor_original_score": 0.687168300151825,
+          "score_gap": 0.034043848514556885,
+          "latency_ms": 25.632,
+          "results": [
+            {
+              "document_id": "doc_009",
+              "chunk_id": "doc_009_chunk_000",
+              "original_score": 0.7212121486663818,
+              "final_score": 0.7212121486663818,
+              "lexical_score": null
+            },
+            {
+              "document_id": "doc_017",
+              "chunk_id": "doc_017_chunk_000",
+              "original_score": 0.687168300151825,
+              "final_score": 0.687168300151825,
+              "lexical_score": null
+            },
+            {
+              "document_id": "doc_012",
+              "chunk_id": "doc_012_chunk_002",
+              "original_score": 0.5543910264968872,
+              "final_score": 0.5543910264968872,
+              "lexical_score": null
+            }
+          ]
+        },
+        {
+          "question_id": "q10",
+          "question": "What information should be considered when planning software development?",
+          "expected_source": "doc_011",
+          "retrieved_sources": [
+            "doc_011",
+            "doc_008",
+            "doc_014"
+          ],
+          "expected_rank": 1,
+          "hit": true,
+          "reciprocal_rank": 1.0,
+          "expected_original_score": 0.7216193079948425,
+          "competitor_original_score": 0.591305136680603,
+          "score_gap": 0.1303141713142395,
+          "latency_ms": 25.784,
+          "results": [
+            {
+              "document_id": "doc_011",
+              "chunk_id": "doc_011_chunk_000",
+              "original_score": 0.7216193079948425,
+              "final_score": 0.7216193079948425,
+              "lexical_score": null
+            },
+            {
+              "document_id": "doc_008",
+              "chunk_id": "doc_008_chunk_000",
+              "original_score": 0.591305136680603,
+              "final_score": 0.591305136680603,
+              "lexical_score": null
+            },
+            {
+              "document_id": "doc_014",
+              "chunk_id": "doc_014_chunk_001",
+              "original_score": 0.5183923244476318,
+              "final_score": 0.5183923244476318,
+              "lexical_score": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "experiment_id": "query_rewrite",
+      "description": "Retrieve using deterministic rewritten queries",
+      "metrics": {
+        "hit_rate": 1.0,
+        "recall_at_k": 1.0,
+        "mrr": 1.0,
+        "average_score_gap": 0.20077,
+        "average_latency_ms": 55.747
+      },
+      "questions": [
+        {
+          "question_id": "q01",
+          "question": "How do new employees get started?",
+          "expected_source": "doc_001",
+          "retrieved_sources": [
+            "doc_001",
+            "doc_025",
+            "doc_030"
+          ],
+          "expected_rank": 1,
+          "hit": true,
+          "reciprocal_rank": 1.0,
+          "expected_original_score": 0.8329902291297913,
+          "competitor_original_score": 0.49871110916137695,
+          "score_gap": 0.3342791199684143,
+          "latency_ms": 43.933,
+          "results": [
+            {
+              "document_id": "doc_001",
+              "chunk_id": "doc_001_chunk_000",
+              "original_score": 0.8329902291297913,
+              "final_score": 0.8329902291297913,
+              "lexical_score": null
+            },
+            {
+              "document_id": "doc_025",
+              "chunk_id": "doc_025_chunk_000",
+              "original_score": 0.49871110916137695,
+              "final_score": 0.49871110916137695,
+              "lexical_score": null
+            },
+            {
+              "document_id": "doc_030",
+              "chunk_id": "doc_030_chunk_000",
+              "original_score": 0.38349074125289917,
+              "final_score": 0.38349074125289917,
+              "lexical_score": null
+            }
+          ]
+        },
+        {
+          "question_id": "q02",
+          "question": "How should employees submit planned leave?",
+          "expected_source": "doc_002",
+          "retrieved_sources": [
+            "doc_002",
+            "doc_020",
+            "doc_025"
+          ],
+          "expected_rank": 1,
+          "hit": true,
+          "reciprocal_rank": 1.0,
+          "expected_original_score": 0.8570570945739746,
+          "competitor_original_score": 0.4526624083518982,
+          "score_gap": 0.4043946862220764,
+          "latency_ms": 45.689,
+          "results": [
+            {
+              "document_id": "doc_002",
+              "chunk_id": "doc_002_chunk_000",
+              "original_score": 0.8570570945739746,
+              "final_score": 0.8570570945739746,
+              "lexical_score": null
+            },
+            {
+              "document_id": "doc_020",
+              "chunk_id": "doc_020_chunk_001",
+              "original_score": 0.4526624083518982,
+              "final_score": 0.4526624083518982,
+              "lexical_score": null
+            },
+            {
+              "document_id": "doc_025",
+              "chunk_id": "doc_025_chunk_000",
+              "original_score": 0.4356902837753296,
+              "final_score": 0.4356902837753296,
+              "lexical_score": null
+            }
+          ]
+        },
+        {
+          "question_id": "q03",
+          "question": "Who should employees contact for hardware and software assistance?",
+          "expected_source": "doc_003",
+          "retrieved_sources": [
+            "doc_003",
+            "doc_017",
+            "doc_009"
+          ],
+          "expected_rank": 1,
+          "hit": true,
+          "reciprocal_rank": 1.0,
+          "expected_original_score": 0.7590110301971436,
+          "competitor_original_score": 0.41164830327033997,
+          "score_gap": 0.3473627269268036,
+          "latency_ms": 42.361,
+          "results": [
+            {
+              "document_id": "doc_003",
+              "chunk_id": "doc_003_chunk_000",
+              "original_score": 0.7590110301971436,
+              "final_score": 0.7590110301971436,
+              "lexical_score": null
+            },
+            {
+              "document_id": "doc_017",
+              "chunk_id": "doc_017_chunk_001",
+              "original_score": 0.41164830327033997,
+              "final_score": 0.41164830327033997,
+              "lexical_score": null
+            },
+            {
+              "document_id": "doc_009",
+              "chunk_id": "doc_009_chunk_000",
+              "original_score": 0.40126362442970276,
+              "final_score": 0.40126362442970276,
+              "lexical_score": null
+            }
+          ]
+        },
+        {
+          "question_id": "q04",
+          "question": "How can an employee reset their password?",
+          "expected_source": "doc_004",
+          "retrieved_sources": [
+            "doc_004",
+            "doc_003",
+            "doc_013"
+          ],
+          "expected_rank": 1,
+          "hit": true,
+          "reciprocal_rank": 1.0,
+          "expected_original_score": 0.6448451280593872,
+          "competitor_original_score": 0.3972000479698181,
+          "score_gap": 0.2476450800895691,
+          "latency_ms": 42.769,
+          "results": [
+            {
+              "document_id": "doc_004",
+              "chunk_id": "doc_004_chunk_000",
+              "original_score": 0.6448451280593872,
+              "final_score": 0.6448451280593872,
+              "lexical_score": null
+            },
+            {
+              "document_id": "doc_003",
+              "chunk_id": "doc_003_chunk_000",
+              "original_score": 0.3972000479698181,
+              "final_score": 0.3972000479698181,
+              "lexical_score": null
+            },
+            {
+              "document_id": "doc_013",
+              "chunk_id": "doc_013_chunk_000",
+              "original_score": 0.327190101146698,
+              "final_score": 0.327190101146698,
+              "lexical_score": null
+            }
+          ]
+        },
+        {
+          "question_id": "q05",
+          "question": "What is required when submitting business expenses?",
+          "expected_source": "doc_005",
+          "retrieved_sources": [
+            "doc_005",
+            "doc_016",
+            "doc_016"
+          ],
+          "expected_rank": 1,
+          "hit": true,
+          "reciprocal_rank": 1.0,
+          "expected_original_score": 0.8993104696273804,
+          "competitor_original_score": 0.6655733585357666,
+          "score_gap": 0.23373711109161377,
+          "latency_ms": 41.454,
+          "results": [
+            {
+              "document_id": "doc_005",
+              "chunk_id": "doc_005_chunk_000",
+              "original_score": 0.8993104696273804,
+              "final_score": 0.8993104696273804,
+              "lexical_score": null
+            },
+            {
+              "document_id": "doc_016",
+              "chunk_id": "doc_016_chunk_000",
+              "original_score": 0.6655733585357666,
+              "final_score": 0.6655733585357666,
+              "lexical_score": null
+            },
+            {
+              "document_id": "doc_016",
+              "chunk_id": "doc_016_chunk_001",
+              "original_score": 0.6197221279144287,
+              "final_score": 0.6197221279144287,
+              "lexical_score": null
+            }
+          ]
+        },
+        {
+          "question_id": "q06",
+          "question": "What should happen before code changes are merged?",
+          "expected_source": "doc_006",
+          "retrieved_sources": [
+            "doc_006",
+            "doc_022",
+            "doc_011"
+          ],
+          "expected_rank": 1,
+          "hit": true,
+          "reciprocal_rank": 1.0,
+          "expected_original_score": 0.7040420770645142,
+          "competitor_original_score": 0.6201398372650146,
+          "score_gap": 0.08390223979949951,
+          "latency_ms": 41.913,
+          "results": [
+            {
+              "document_id": "doc_006",
+              "chunk_id": "doc_006_chunk_000",
+              "original_score": 0.7040420770645142,
+              "final_score": 0.7040420770645142,
+              "lexical_score": null
+            },
+            {
+              "document_id": "doc_022",
+              "chunk_id": "doc_022_chunk_001",
+              "original_score": 0.6201398372650146,
+              "final_score": 0.6201398372650146,
+              "lexical_score": null
+            },
+            {
+              "document_id": "doc_011",
+              "chunk_id": "doc_011_chunk_001",
+              "original_score": 0.5653474926948547,
+              "final_score": 0.5653474926948547,
+              "lexical_score": null
+            }
+          ]
+        },
+        {
+          "question_id": "q07",
+          "question": "How should security incidents be reported?",
+          "expected_source": "doc_007",
+          "retrieved_sources": [
+            "doc_007",
+            "doc_013",
+            "doc_029"
+          ],
+          "expected_rank": 1,
+          "hit": true,
+          "reciprocal_rank": 1.0,
+          "expected_original_score": 0.8136336803436279,
+          "competitor_original_score": 0.7231639623641968,
+          "score_gap": 0.09046971797943115,
+          "latency_ms": 180.145,
+          "results": [
+            {
+              "document_id": "doc_007",
+              "chunk_id": "doc_007_chunk_000",
+              "original_score": 0.8136336803436279,
+              "final_score": 0.8136336803436279,
+              "lexical_score": null
+            },
+            {
+              "document_id": "doc_013",
+              "chunk_id": "doc_013_chunk_002",
+              "original_score": 0.7231639623641968,
+              "final_score": 0.7231639623641968,
+              "lexical_score": null
+            },
+            {
+              "document_id": "doc_029",
+              "chunk_id": "doc_029_chunk_000",
+              "original_score": 0.6285526752471924,
+              "final_score": 0.6285526752471924,
+              "lexical_score": null
+            }
+          ]
+        },
+        {
+          "question_id": "q08",
+          "question": "What should a project plan contain?",
+          "expected_source": "doc_008",
+          "retrieved_sources": [
+            "doc_008",
+            "doc_014",
+            "doc_011"
+          ],
+          "expected_rank": 1,
+          "hit": true,
+          "reciprocal_rank": 1.0,
+          "expected_original_score": 0.7539193630218506,
+          "competitor_original_score": 0.6354126930236816,
+          "score_gap": 0.11850666999816895,
+          "latency_ms": 37.59,
+          "results": [
+            {
+              "document_id": "doc_008",
+              "chunk_id": "doc_008_chunk_000",
+              "original_score": 0.7539193630218506,
+              "final_score": 0.7539193630218506,
+              "lexical_score": null
+            },
+            {
+              "document_id": "doc_014",
+              "chunk_id": "doc_014_chunk_000",
+              "original_score": 0.6354126930236816,
+              "final_score": 0.6354126930236816,
+              "lexical_score": null
+            },
+            {
+              "document_id": "doc_011",
+              "chunk_id": "doc_011_chunk_000",
+              "original_score": 0.5472500324249268,
+              "final_score": 0.5472500324249268,
+              "lexical_score": null
+            }
+          ]
+        },
+        {
+          "question_id": "q09",
+          "question": "How should customer support requests be handled?",
+          "expected_source": "doc_009",
+          "retrieved_sources": [
+            "doc_009",
+            "doc_017",
+            "doc_017"
+          ],
+          "expected_rank": 1,
+          "hit": true,
+          "reciprocal_rank": 1.0,
+          "expected_original_score": 0.7861987948417664,
+          "competitor_original_score": 0.7691125869750977,
+          "score_gap": 0.0170862078666687,
+          "latency_ms": 40.995,
+          "results": [
+            {
+              "document_id": "doc_009",
+              "chunk_id": "doc_009_chunk_000",
+              "original_score": 0.7861987948417664,
+              "final_score": 0.7861987948417664,
+              "lexical_score": null
+            },
+            {
+              "document_id": "doc_017",
+              "chunk_id": "doc_017_chunk_000",
+              "original_score": 0.7691125869750977,
+              "final_score": 0.7691125869750977,
+              "lexical_score": null
+            },
+            {
+              "document_id": "doc_017",
+              "chunk_id": "doc_017_chunk_001",
+              "original_score": 0.4069807231426239,
+              "final_score": 0.4069807231426239,
+              "lexical_score": null
+            }
+          ]
+        },
+        {
+          "question_id": "q10",
+          "question": "What information should be considered when planning software development?",
+          "expected_source": "doc_011",
+          "retrieved_sources": [
+            "doc_011",
+            "doc_008",
+            "doc_014"
+          ],
+          "expected_rank": 1,
+          "hit": true,
+          "reciprocal_rank": 1.0,
+          "expected_original_score": 0.7216193079948425,
+          "competitor_original_score": 0.591305136680603,
+          "score_gap": 0.1303141713142395,
+          "latency_ms": 40.619,
+          "results": [
+            {
+              "document_id": "doc_011",
+              "chunk_id": "doc_011_chunk_000",
+              "original_score": 0.7216193079948425,
+              "final_score": 0.7216193079948425,
+              "lexical_score": null
+            },
+            {
+              "document_id": "doc_008",
+              "chunk_id": "doc_008_chunk_000",
+              "original_score": 0.591305136680603,
+              "final_score": 0.591305136680603,
+              "lexical_score": null
+            },
+            {
+              "document_id": "doc_014",
+              "chunk_id": "doc_014_chunk_001",
+              "original_score": 0.5183923244476318,
+              "final_score": 0.5183923244476318,
+              "lexical_score": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "experiment_id": "reranking",
+      "description": "Vector retrieval followed by lexical + vector reranking",
+      "metrics": {
+        "hit_rate": 1.0,
+        "recall_at_k": 1.0,
+        "mrr": 1.0,
+        "average_score_gap": 0.193643,
+        "average_latency_ms": 42.546
+      },
+      "questions": [
+        {
+          "question_id": "q01",
+          "question": "How do new employees get started?",
+          "expected_source": "doc_001",
+          "retrieved_sources": [
+            "doc_001",
+            "doc_025",
+            "doc_003"
+          ],
+          "expected_rank": 1,
+          "hit": true,
+          "reciprocal_rank": 1.0,
+          "expected_original_score": 0.6131595373153687,
+          "competitor_original_score": 0.367844820022583,
+          "score_gap": 0.24531471729278564,
+          "latency_ms": 45.375,
+          "results": [
+            {
+              "document_id": "doc_001",
+              "chunk_id": "doc_001_chunk_000",
+              "original_score": 0.6131595373153687,
+              "final_score": 0.543203,
+              "lexical_score": 0.333333
+            },
+            {
+              "document_id": "doc_025",
+              "chunk_id": "doc_025_chunk_000",
+              "original_score": 0.367844820022583,
+              "final_score": 0.31755,
+              "lexical_score": 0.166667
+            },
+            {
+              "document_id": "doc_003",
+              "chunk_id": "doc_003_chunk_000",
+              "original_score": 0.33776217699050903,
+              "final_score": 0.294988,
+              "lexical_score": 0.166667
+            }
+          ]
+        },
+        {
+          "question_id": "q02",
+          "question": "How should employees submit planned leave?",
+          "expected_source": "doc_002",
+          "retrieved_sources": [
+            "doc_002",
+            "doc_025",
+            "doc_026"
+          ],
+          "expected_rank": 1,
+          "hit": true,
+          "reciprocal_rank": 1.0,
+          "expected_original_score": 0.8570570945739746,
+          "competitor_original_score": 0.4356902837753296,
+          "score_gap": 0.421366810798645,
+          "latency_ms": 44.852,
+          "results": [
+            {
+              "document_id": "doc_002",
+              "chunk_id": "doc_002_chunk_000",
+              "original_score": 0.8570570945739746,
+              "final_score": 0.851126,
+              "lexical_score": 0.833333
+            },
+            {
+              "document_id": "doc_025",
+              "chunk_id": "doc_025_chunk_000",
+              "original_score": 0.4356902837753296,
+              "final_score": 0.410101,
+              "lexical_score": 0.333333
+            },
+            {
+              "document_id": "doc_026",
+              "chunk_id": "doc_026_chunk_001",
+              "original_score": 0.40404900908470154,
+              "final_score": 0.38637,
+              "lexical_score": 0.333333
+            }
+          ]
+        },
+        {
+          "question_id": "q03",
+          "question": "Who should employees contact for hardware and software assistance?",
+          "expected_source": "doc_003",
+          "retrieved_sources": [
+            "doc_003",
+            "doc_013",
+            "doc_017"
+          ],
+          "expected_rank": 1,
+          "hit": true,
+          "reciprocal_rank": 1.0,
+          "expected_original_score": 0.7590110301971436,
+          "competitor_original_score": 0.41164830327033997,
+          "score_gap": 0.3473627269268036,
+          "latency_ms": 43.464,
+          "results": [
+            {
+              "document_id": "doc_003",
+              "chunk_id": "doc_003_chunk_000",
+              "original_score": 0.7590110301971436,
+              "final_score": 0.763703,
+              "lexical_score": 0.777778
+            },
+            {
+              "document_id": "doc_013",
+              "chunk_id": "doc_013_chunk_001",
+              "original_score": 0.39356401562690735,
+              "final_score": 0.406284,
+              "lexical_score": 0.444444
+            },
+            {
+              "document_id": "doc_017",
+              "chunk_id": "doc_017_chunk_001",
+              "original_score": 0.41164830327033997,
+              "final_score": 0.364292,
+              "lexical_score": 0.222222
+            }
+          ]
+        },
+        {
+          "question_id": "q04",
+          "question": "How can an employee reset their password?",
+          "expected_source": "doc_004",
+          "retrieved_sources": [
+            "doc_004",
+            "doc_003",
+            "doc_013"
+          ],
+          "expected_rank": 1,
+          "hit": true,
+          "reciprocal_rank": 1.0,
+          "expected_original_score": 0.6448451280593872,
+          "competitor_original_score": 0.3972000479698181,
+          "score_gap": 0.2476450800895691,
+          "latency_ms": 40.498,
+          "results": [
+            {
+              "document_id": "doc_004",
+              "chunk_id": "doc_004_chunk_000",
+              "original_score": 0.6448451280593872,
+              "final_score": 0.555062,
+              "lexical_score": 0.285714
+            },
+            {
+              "document_id": "doc_003",
+              "chunk_id": "doc_003_chunk_000",
+              "original_score": 0.3972000479698181,
+              "final_score": 0.333614,
+              "lexical_score": 0.142857
+            },
+            {
+              "document_id": "doc_013",
+              "chunk_id": "doc_013_chunk_000",
+              "original_score": 0.327190101146698,
+              "final_score": 0.245393,
+              "lexical_score": 0.0
+            }
+          ]
+        },
+        {
+          "question_id": "q05",
+          "question": "What is required when submitting business expenses?",
+          "expected_source": "doc_005",
+          "retrieved_sources": [
+            "doc_005",
+            "doc_016",
+            "doc_016"
+          ],
+          "expected_rank": 1,
+          "hit": true,
+          "reciprocal_rank": 1.0,
+          "expected_original_score": 0.8403663635253906,
+          "competitor_original_score": 0.6099304556846619,
+          "score_gap": 0.23043590784072876,
+          "latency_ms": 42.387,
+          "results": [
+            {
+              "document_id": "doc_005",
+              "chunk_id": "doc_005_chunk_000",
+              "original_score": 0.8403663635253906,
+              "final_score": 0.737418,
+              "lexical_score": 0.428571
+            },
+            {
+              "document_id": "doc_016",
+              "chunk_id": "doc_016_chunk_000",
+              "original_score": 0.6099304556846619,
+              "final_score": 0.636019,
+              "lexical_score": 0.714286
+            },
+            {
+              "document_id": "doc_016",
+              "chunk_id": "doc_016_chunk_001",
+              "original_score": 0.5353062748908997,
+              "final_score": 0.508623,
+              "lexical_score": 0.428571
+            }
+          ]
+        },
+        {
+          "question_id": "q06",
+          "question": "What should happen before code changes are merged?",
+          "expected_source": "doc_006",
+          "retrieved_sources": [
+            "doc_006",
+            "doc_022",
+            "doc_011"
+          ],
+          "expected_rank": 1,
+          "hit": true,
+          "reciprocal_rank": 1.0,
+          "expected_original_score": 0.7238729000091553,
+          "competitor_original_score": 0.6077370643615723,
+          "score_gap": 0.11613583564758301,
+          "latency_ms": 40.279,
+          "results": [
+            {
+              "document_id": "doc_006",
+              "chunk_id": "doc_006_chunk_000",
+              "original_score": 0.7238729000091553,
+              "final_score": 0.730405,
+              "lexical_score": 0.75
+            },
+            {
+              "document_id": "doc_022",
+              "chunk_id": "doc_022_chunk_001",
+              "original_score": 0.6077370643615723,
+              "final_score": 0.580803,
+              "lexical_score": 0.5
+            },
+            {
+              "document_id": "doc_011",
+              "chunk_id": "doc_011_chunk_001",
+              "original_score": 0.4368203580379486,
+              "final_score": 0.483865,
+              "lexical_score": 0.625
+            }
+          ]
+        },
+        {
+          "question_id": "q07",
+          "question": "How should security incidents be reported?",
+          "expected_source": "doc_007",
+          "retrieved_sources": [
+            "doc_007",
+            "doc_013",
+            "doc_029"
+          ],
+          "expected_rank": 1,
+          "hit": true,
+          "reciprocal_rank": 1.0,
+          "expected_original_score": 0.7626557350158691,
+          "competitor_original_score": 0.7173542976379395,
+          "score_gap": 0.04530143737792969,
+          "latency_ms": 41.37,
+          "results": [
+            {
+              "document_id": "doc_007",
+              "chunk_id": "doc_007_chunk_000",
+              "original_score": 0.7626557350158691,
+              "final_score": 0.780325,
+              "lexical_score": 0.833333
+            },
+            {
+              "document_id": "doc_013",
+              "chunk_id": "doc_013_chunk_002",
+              "original_score": 0.7173542976379395,
+              "final_score": 0.746349,
+              "lexical_score": 0.833333
+            },
+            {
+              "document_id": "doc_029",
+              "chunk_id": "doc_029_chunk_000",
+              "original_score": 0.6159545183181763,
+              "final_score": 0.628633,
+              "lexical_score": 0.666667
+            }
+          ]
+        },
+        {
+          "question_id": "q08",
+          "question": "What should a project plan contain?",
+          "expected_source": "doc_008",
+          "retrieved_sources": [
+            "doc_008",
+            "doc_014",
+            "doc_014"
+          ],
+          "expected_rank": 1,
+          "hit": true,
+          "reciprocal_rank": 1.0,
+          "expected_original_score": 0.7539193630218506,
+          "competitor_original_score": 0.6354126930236816,
+          "score_gap": 0.11850666999816895,
+          "latency_ms": 42.209,
+          "results": [
+            {
+              "document_id": "doc_008",
+              "chunk_id": "doc_008_chunk_000",
+              "original_score": 0.7539193630218506,
+              "final_score": 0.648773,
+              "lexical_score": 0.333333
+            },
+            {
+              "document_id": "doc_014",
+              "chunk_id": "doc_014_chunk_000",
+              "original_score": 0.6354126930236816,
+              "final_score": 0.643226,
+              "lexical_score": 0.666667
+            },
+            {
+              "document_id": "doc_014",
+              "chunk_id": "doc_014_chunk_001",
+              "original_score": 0.5431691408157349,
+              "final_score": 0.532377,
+              "lexical_score": 0.5
+            }
+          ]
+        },
+        {
+          "question_id": "q09",
+          "question": "How should customer support requests be handled?",
+          "expected_source": "doc_009",
+          "retrieved_sources": [
+            "doc_009",
+            "doc_017",
+            "doc_017"
+          ],
+          "expected_rank": 1,
+          "hit": true,
+          "reciprocal_rank": 1.0,
+          "expected_original_score": 0.7212121486663818,
+          "competitor_original_score": 0.687168300151825,
+          "score_gap": 0.034043848514556885,
+          "latency_ms": 43.575,
+          "results": [
+            {
+              "document_id": "doc_009",
+              "chunk_id": "doc_009_chunk_000",
+              "original_score": 0.7212121486663818,
+              "final_score": 0.719481,
+              "lexical_score": 0.714286
+            },
+            {
+              "document_id": "doc_017",
+              "chunk_id": "doc_017_chunk_000",
+              "original_score": 0.687168300151825,
+              "final_score": 0.693948,
+              "lexical_score": 0.714286
+            },
+            {
+              "document_id": "doc_017",
+              "chunk_id": "doc_017_chunk_001",
+              "original_score": 0.5286074876785278,
+              "final_score": 0.539313,
+              "lexical_score": 0.571429
+            }
+          ]
+        },
+        {
+          "question_id": "q10",
+          "question": "What information should be considered when planning software development?",
+          "expected_source": "doc_011",
+          "retrieved_sources": [
+            "doc_011",
+            "doc_014",
+            "doc_008"
+          ],
+          "expected_rank": 1,
+          "hit": true,
+          "reciprocal_rank": 1.0,
+          "expected_original_score": 0.7216193079948425,
+          "competitor_original_score": 0.591305136680603,
+          "score_gap": 0.1303141713142395,
+          "latency_ms": 41.451,
+          "results": [
+            {
+              "document_id": "doc_011",
+              "chunk_id": "doc_011_chunk_000",
+              "original_score": 0.7216193079948425,
+              "final_score": 0.652326,
+              "lexical_score": 0.444444
+            },
+            {
+              "document_id": "doc_014",
+              "chunk_id": "doc_014_chunk_000",
+              "original_score": 0.5135148763656616,
+              "final_score": 0.496247,
+              "lexical_score": 0.444444
+            },
+            {
+              "document_id": "doc_008",
+              "chunk_id": "doc_008_chunk_000",
+              "original_score": 0.591305136680603,
+              "final_score": 0.471257,
+              "lexical_score": 0.111111
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "experiment_id": "query_rewrite_reranking",
+      "description": "Query rewriting followed by candidate reranking",
+      "metrics": {
+        "hit_rate": 1.0,
+        "recall_at_k": 1.0,
+        "mrr": 0.95,
+        "average_score_gap": 0.202467,
+        "average_latency_ms": 41.098
+      },
+      "questions": [
+        {
+          "question_id": "q01",
+          "question": "How do new employees get started?",
+          "expected_source": "doc_001",
+          "retrieved_sources": [
+            "doc_001",
+            "doc_025",
+            "doc_003"
+          ],
+          "expected_rank": 1,
+          "hit": true,
+          "reciprocal_rank": 1.0,
+          "expected_original_score": 0.8329902291297913,
+          "competitor_original_score": 0.49871110916137695,
+          "score_gap": 0.3342791199684143,
+          "latency_ms": 45.47,
+          "results": [
+            {
+              "document_id": "doc_001",
+              "chunk_id": "doc_001_chunk_000",
+              "original_score": 0.8329902291297913,
+              "final_score": 0.791409,
+              "lexical_score": 0.666667
+            },
+            {
+              "document_id": "doc_025",
+              "chunk_id": "doc_025_chunk_000",
+              "original_score": 0.49871110916137695,
+              "final_score": 0.457367,
+              "lexical_score": 0.333333
+            },
+            {
+              "document_id": "doc_003",
+              "chunk_id": "doc_003_chunk_000",
+              "original_score": 0.3599279522895813,
+              "final_score": 0.353279,
+              "lexical_score": 0.333333
+            }
+          ]
+        },
+        {
+          "question_id": "q02",
+          "question": "How should employees submit planned leave?",
+          "expected_source": "doc_002",
+          "retrieved_sources": [
+            "doc_002",
+            "doc_025",
+            "doc_026"
+          ],
+          "expected_rank": 1,
+          "hit": true,
+          "reciprocal_rank": 1.0,
+          "expected_original_score": 0.8570570945739746,
+          "competitor_original_score": 0.4356902837753296,
+          "score_gap": 0.421366810798645,
+          "latency_ms": 39.402,
+          "results": [
+            {
+              "document_id": "doc_002",
+              "chunk_id": "doc_002_chunk_000",
+              "original_score": 0.8570570945739746,
+              "final_score": 0.851126,
+              "lexical_score": 0.833333
+            },
+            {
+              "document_id": "doc_025",
+              "chunk_id": "doc_025_chunk_000",
+              "original_score": 0.4356902837753296,
+              "final_score": 0.410101,
+              "lexical_score": 0.333333
+            },
+            {
+              "document_id": "doc_026",
+              "chunk_id": "doc_026_chunk_001",
+              "original_score": 0.40404900908470154,
+              "final_score": 0.38637,
+              "lexical_score": 0.333333
+            }
+          ]
+        },
+        {
+          "question_id": "q03",
+          "question": "Who should employees contact for hardware and software assistance?",
+          "expected_source": "doc_003",
+          "retrieved_sources": [
+            "doc_003",
+            "doc_013",
+            "doc_017"
+          ],
+          "expected_rank": 1,
+          "hit": true,
+          "reciprocal_rank": 1.0,
+          "expected_original_score": 0.7590110301971436,
+          "competitor_original_score": 0.41164830327033997,
+          "score_gap": 0.3473627269268036,
+          "latency_ms": 39.448,
+          "results": [
+            {
+              "document_id": "doc_003",
+              "chunk_id": "doc_003_chunk_000",
+              "original_score": 0.7590110301971436,
+              "final_score": 0.763703,
+              "lexical_score": 0.777778
+            },
+            {
+              "document_id": "doc_013",
+              "chunk_id": "doc_013_chunk_001",
+              "original_score": 0.39356401562690735,
+              "final_score": 0.406284,
+              "lexical_score": 0.444444
+            },
+            {
+              "document_id": "doc_017",
+              "chunk_id": "doc_017_chunk_001",
+              "original_score": 0.41164830327033997,
+              "final_score": 0.364292,
+              "lexical_score": 0.222222
+            }
+          ]
+        },
+        {
+          "question_id": "q04",
+          "question": "How can an employee reset their password?",
+          "expected_source": "doc_004",
+          "retrieved_sources": [
+            "doc_004",
+            "doc_003",
+            "doc_013"
+          ],
+          "expected_rank": 1,
+          "hit": true,
+          "reciprocal_rank": 1.0,
+          "expected_original_score": 0.6448451280593872,
+          "competitor_original_score": 0.3972000479698181,
+          "score_gap": 0.2476450800895691,
+          "latency_ms": 40.27,
+          "results": [
+            {
+              "document_id": "doc_004",
+              "chunk_id": "doc_004_chunk_000",
+              "original_score": 0.6448451280593872,
+              "final_score": 0.555062,
+              "lexical_score": 0.285714
+            },
+            {
+              "document_id": "doc_003",
+              "chunk_id": "doc_003_chunk_000",
+              "original_score": 0.3972000479698181,
+              "final_score": 0.333614,
+              "lexical_score": 0.142857
+            },
+            {
+              "document_id": "doc_013",
+              "chunk_id": "doc_013_chunk_000",
+              "original_score": 0.327190101146698,
+              "final_score": 0.245393,
+              "lexical_score": 0.0
+            }
+          ]
+        },
+        {
+          "question_id": "q05",
+          "question": "What is required when submitting business expenses?",
+          "expected_source": "doc_005",
+          "retrieved_sources": [
+            "doc_005",
+            "doc_016",
+            "doc_016"
+          ],
+          "expected_rank": 1,
+          "hit": true,
+          "reciprocal_rank": 1.0,
+          "expected_original_score": 0.8993104696273804,
+          "competitor_original_score": 0.6655733585357666,
+          "score_gap": 0.23373711109161377,
+          "latency_ms": 37.498,
+          "results": [
+            {
+              "document_id": "doc_005",
+              "chunk_id": "doc_005_chunk_000",
+              "original_score": 0.8993104696273804,
+              "final_score": 0.861983,
+              "lexical_score": 0.75
+            },
+            {
+              "document_id": "doc_016",
+              "chunk_id": "doc_016_chunk_000",
+              "original_score": 0.6655733585357666,
+              "final_score": 0.71793,
+              "lexical_score": 0.875
+            },
+            {
+              "document_id": "doc_016",
+              "chunk_id": "doc_016_chunk_001",
+              "original_score": 0.6197221279144287,
+              "final_score": 0.527292,
+              "lexical_score": 0.25
+            }
+          ]
+        },
+        {
+          "question_id": "q06",
+          "question": "What should happen before code changes are merged?",
+          "expected_source": "doc_006",
+          "retrieved_sources": [
+            "doc_006",
+            "doc_022",
+            "doc_011"
+          ],
+          "expected_rank": 1,
+          "hit": true,
+          "reciprocal_rank": 1.0,
+          "expected_original_score": 0.7040420770645142,
+          "competitor_original_score": 0.6201398372650146,
+          "score_gap": 0.08390223979949951,
+          "latency_ms": 44.699,
+          "results": [
+            {
+              "document_id": "doc_006",
+              "chunk_id": "doc_006_chunk_000",
+              "original_score": 0.7040420770645142,
+              "final_score": 0.684282,
+              "lexical_score": 0.625
+            },
+            {
+              "document_id": "doc_022",
+              "chunk_id": "doc_022_chunk_001",
+              "original_score": 0.6201398372650146,
+              "final_score": 0.590105,
+              "lexical_score": 0.5
+            },
+            {
+              "document_id": "doc_011",
+              "chunk_id": "doc_011_chunk_001",
+              "original_score": 0.5653474926948547,
+              "final_score": 0.580261,
+              "lexical_score": 0.625
+            }
+          ]
+        },
+        {
+          "question_id": "q07",
+          "question": "How should security incidents be reported?",
+          "expected_source": "doc_007",
+          "retrieved_sources": [
+            "doc_007",
+            "doc_013",
+            "doc_029"
+          ],
+          "expected_rank": 1,
+          "hit": true,
+          "reciprocal_rank": 1.0,
+          "expected_original_score": 0.8136336803436279,
+          "competitor_original_score": 0.7231639623641968,
+          "score_gap": 0.09046971797943115,
+          "latency_ms": 49.14,
+          "results": [
+            {
+              "document_id": "doc_007",
+              "chunk_id": "doc_007_chunk_000",
+              "original_score": 0.8136336803436279,
+              "final_score": 0.785225,
+              "lexical_score": 0.7
+            },
+            {
+              "document_id": "doc_013",
+              "chunk_id": "doc_013_chunk_002",
+              "original_score": 0.7231639623641968,
+              "final_score": 0.767373,
+              "lexical_score": 0.9
+            },
+            {
+              "document_id": "doc_029",
+              "chunk_id": "doc_029_chunk_000",
+              "original_score": 0.6285526752471924,
+              "final_score": 0.621415,
+              "lexical_score": 0.6
+            }
+          ]
+        },
+        {
+          "question_id": "q08",
+          "question": "What should a project plan contain?",
+          "expected_source": "doc_008",
+          "retrieved_sources": [
+            "doc_008",
+            "doc_014",
+            "doc_014"
+          ],
+          "expected_rank": 1,
+          "hit": true,
+          "reciprocal_rank": 1.0,
+          "expected_original_score": 0.7539193630218506,
+          "competitor_original_score": 0.6354126930236816,
+          "score_gap": 0.11850666999816895,
+          "latency_ms": 44.028,
+          "results": [
+            {
+              "document_id": "doc_008",
+              "chunk_id": "doc_008_chunk_000",
+              "original_score": 0.7539193630218506,
+              "final_score": 0.648773,
+              "lexical_score": 0.333333
+            },
+            {
+              "document_id": "doc_014",
+              "chunk_id": "doc_014_chunk_000",
+              "original_score": 0.6354126930236816,
+              "final_score": 0.643226,
+              "lexical_score": 0.666667
+            },
+            {
+              "document_id": "doc_014",
+              "chunk_id": "doc_014_chunk_001",
+              "original_score": 0.5431691408157349,
+              "final_score": 0.532377,
+              "lexical_score": 0.5
+            }
+          ]
+        },
+        {
+          "question_id": "q09",
+          "question": "How should customer support requests be handled?",
+          "expected_source": "doc_009",
+          "retrieved_sources": [
+            "doc_017",
+            "doc_009",
+            "doc_017"
+          ],
+          "expected_rank": 2,
+          "hit": true,
+          "reciprocal_rank": 0.5,
+          "expected_original_score": 0.7861987948417664,
+          "competitor_original_score": 0.7691125869750977,
+          "score_gap": 0.0170862078666687,
+          "latency_ms": 36.017,
+          "results": [
+            {
+              "document_id": "doc_017",
+              "chunk_id": "doc_017_chunk_000",
+              "original_score": 0.7691125869750977,
+              "final_score": 0.733084,
+              "lexical_score": 0.625
+            },
+            {
+              "document_id": "doc_009",
+              "chunk_id": "doc_009_chunk_000",
+              "original_score": 0.7861987948417664,
+              "final_score": 0.714649,
+              "lexical_score": 0.5
+            },
+            {
+              "document_id": "doc_017",
+              "chunk_id": "doc_017_chunk_001",
+              "original_score": 0.4069807231426239,
+              "final_score": 0.398986,
+              "lexical_score": 0.375
+            }
+          ]
+        },
+        {
+          "question_id": "q10",
+          "question": "What information should be considered when planning software development?",
+          "expected_source": "doc_011",
+          "retrieved_sources": [
+            "doc_011",
+            "doc_014",
+            "doc_008"
+          ],
+          "expected_rank": 1,
+          "hit": true,
+          "reciprocal_rank": 1.0,
+          "expected_original_score": 0.7216193079948425,
+          "competitor_original_score": 0.591305136680603,
+          "score_gap": 0.1303141713142395,
+          "latency_ms": 35.007,
+          "results": [
+            {
+              "document_id": "doc_011",
+              "chunk_id": "doc_011_chunk_000",
+              "original_score": 0.7216193079948425,
+              "final_score": 0.652326,
+              "lexical_score": 0.444444
+            },
+            {
+              "document_id": "doc_014",
+              "chunk_id": "doc_014_chunk_000",
+              "original_score": 0.5135148763656616,
+              "final_score": 0.496247,
+              "lexical_score": 0.444444
+            },
+            {
+              "document_id": "doc_008",
+              "chunk_id": "doc_008_chunk_000",
+              "original_score": 0.591305136680603,
+              "final_score": 0.471257,
+              "lexical_score": 0.111111
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

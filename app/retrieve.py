@@ -1,3 +1,4 @@
+from app.query_rewrite import rewrite_query
 from app.search import SemanticSearcher
 
 
@@ -12,20 +13,26 @@ def retrieve(
     min_score: float = DEFAULT_MIN_SCORE,
 ) -> list[dict]:
     """
-    Retrieve relevant chunks for a question.
-
-    Applies top-k, optional category filtering,
-    and minimum similarity score.
+    Retrieve relevant chunks using the selected Day 10
+    query-rewriting retrieval configuration.
     """
 
     searcher = SemanticSearcher()
 
-    return searcher.search(
-        question=question,
+    rewritten_question = rewrite_query(question)
+
+    results = searcher.search(
+        question=rewritten_question,
         top_k=top_k,
         category=category,
         min_score=min_score,
     )
+
+    for result in results:
+        result["original_query"] = question
+        result["rewritten_query"] = rewritten_question
+
+    return results
 
 
 def format_context(results: list[dict]) -> str:
