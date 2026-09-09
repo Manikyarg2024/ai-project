@@ -63,6 +63,25 @@ def insert_document(
             ),
         )
 
+def get_document(document_id: str) -> sqlite3.Row | None:
+    """Return a document by ID, or None when it does not exist."""
+
+    with get_connection() as connection:
+        row = connection.execute(
+            """
+            SELECT
+                document_id,
+                title,
+                source_path,
+                updated_at
+            FROM documents
+            WHERE document_id = ?
+            """,
+            (document_id,),
+        ).fetchone()
+
+    return row
+
 
 def log_processing_event(
     event_type: str,
