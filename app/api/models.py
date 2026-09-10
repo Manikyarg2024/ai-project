@@ -23,3 +23,10 @@ class DocumentResponse(BaseModel):
     source_path: str
     updated_at: str
     processing_status: str
+
+class ErrorResponse(BaseModel):
+    """Consistent error response returned by the API."""
+
+    request_id: str
+    error_code: str
+    message: str

@@ -13,9 +13,11 @@ class SourceReference(BaseModel):
     preview: str
 
 
+
 class AnswerResponse(BaseModel):
     """Structured response returned by the grounded Q&A pipeline."""
 
+    request_id: str | None = None
     status: Literal["answered", "insufficient_evidence"]
     answer: str
     sources: list[SourceReference] = Field(default_factory=list)

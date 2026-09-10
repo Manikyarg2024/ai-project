@@ -9,10 +9,16 @@ from app.api.models import (
     IngestRequest,
     IngestResponse,
 )
-from app.database import get_document
+
+from app.database import get_document, log_retrieved_source
 from app.ingest import ingest_folder
 from app.rag import answer_question
 from app.output_models import AnswerResponse
+
+# API routes remain synchronous because the current RAG pipeline uses
+# synchronous database, file, retrieval, and model-provider operations.
+# FastAPI executes synchronous route handlers in its threadpool, avoiding
+# blocking the main event loop.
 
 router = APIRouter()
 
@@ -61,13 +67,26 @@ def ingest(request: IngestRequest) -> IngestResponse:
         raise HTTPException(status_code=400, detail=str(exc)) from exc
 
 
+
 @router.post("/ask", response_model=AnswerResponse)
-def ask(request: AskRequest) -> AnswerResponse:
-    return answer_question(
+def ask(request: AskRequest, http_request: Request) -> AnswerResponse:
+    response = answer_question(
         question=request.question,
         top_k=request.top_k,
         min_score=request.min_score,
     )
+
+    response.request_id = http_request.state.request_id
+
+    for rank, source in enumerate(response.sources, start=1):
+        log_retrieved_source(
+            request_id=http_request.state.request_id,
+            source_id=source.chunk_id,
+            score=source.score,
+            rank=rank,
+        )
+
+    return response
 
 @router.get("/documents/{document_id}", response_model=DocumentResponse)
 def get_document_by_id(document_id: str) -> DocumentResponse:

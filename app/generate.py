@@ -1,6 +1,7 @@
 from app.response_validator import validate_citations  
 import json
 from pathlib import Path
+from app.api.errors import ProviderError
 
 from app.model_client import ModelClient
 from app.output_models import AnswerResponse
@@ -37,12 +38,18 @@ def generate_grounded_answer(
     """Generate and parse a grounded answer."""
     prompt = build_grounded_prompt(question, results)
 
+
     client = ModelClient()
-    response = client.generate(prompt)
+    try:
+        response = client.generate(prompt)
+    except Exception as exc:
+        raise ProviderError() from exc
 
-    data = json.loads(response.text)
-
-    answer_response = AnswerResponse.model_validate(data)
+    try:
+        data = json.loads(response.text)
+        answer_response = AnswerResponse.model_validate(data)
+    except (json.JSONDecodeError, ValueError) as exc:
+        raise ProviderError() from exc
 
     return validate_citations(
         response=answer_response,

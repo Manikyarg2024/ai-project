@@ -111,3 +111,90 @@ def log_processing_event(
                 error_details,
             ),
         )
+
+def create_api_request(
+    request_id: str,
+    endpoint: str,
+    started_at: str,
+    model_version: str | None = None,
+    prompt_version: str | None = None,
+) -> None:
+    """Create an observability record for a new API request."""
+
+    with get_connection() as connection:
+        connection.execute(
+            """
+            INSERT INTO api_requests (
+                request_id,
+                endpoint,
+                started_at,
+                model_version,
+                prompt_version,
+                outcome
+            )
+            VALUES (?, ?, ?, ?, ?, ?)
+            """,
+            (
+                request_id,
+                endpoint,
+                started_at,
+                model_version,
+                prompt_version,
+                "started",
+            ),
+        )
+
+
+def update_api_request(
+    request_id: str,
+    total_latency_ms: int,
+    outcome: str,
+    error_category: str | None = None,
+) -> None:
+    """Complete an API request observability record."""
+
+    with get_connection() as connection:
+        connection.execute(
+            """
+            UPDATE api_requests
+            SET
+                total_latency_ms = ?,
+                outcome = ?,
+                error_category = ?
+            WHERE request_id = ?
+            """,
+            (
+                total_latency_ms,
+                outcome,
+                error_category,
+                request_id,
+            ),
+        )
+
+
+def log_retrieved_source(
+    request_id: str,
+    source_id: str,
+    score: float,
+    rank: int,
+) -> None:
+    """Record a source retrieved during an API request."""
+
+    with get_connection() as connection:
+        connection.execute(
+            """
+            INSERT INTO retrieved_source_events (
+                request_id,
+                source_id,
+                score,
+                rank
+            )
+            VALUES (?, ?, ?, ?)
+            """,
+            (
+                request_id,
+                source_id,
+                score,
+                rank,
+            ),
+        )
